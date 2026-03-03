@@ -1,0 +1,51 @@
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="watercolor">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3" />
+      <feGaussianBlur stdDeviation="0.5" />
+    </filter>
+  </defs>
+  
+  <g opacity="0.1" fill="#8FA998">
+    <!-- Branch 1 -->
+    <g transform="translate(50,50) rotate(15) scale(0.8)" filter="url(#watercolor)">
+       <path d="M0,100 Q0,50 20,0" stroke="#5F7565" stroke-width="2" fill="none" />
+       <ellipse cx="0" cy="90" rx="8" ry="15" transform="rotate(-30 0 90)" />
+       <ellipse cx="5" cy="70" rx="8" ry="15" transform="rotate(30 5 70)" />
+       <ellipse cx="10" cy="50" rx="8" ry="15" transform="rotate(-20 10 50)" />
+       <ellipse cx="15" cy="30" rx="8" ry="15" transform="rotate(20 15 30)" />
+       <ellipse cx="20" cy="10" rx="8" ry="15" transform="rotate(0 20 10)" />
+    </g>
+
+    <!-- Branch 2 -->
+    <g transform="translate(250,150) rotate(-45) scale(1.2)" filter="url(#watercolor)">
+       <path d="M0,100 Q0,50 20,0" stroke="#5F7565" stroke-width="2" fill="none" />
+       <ellipse cx="0" cy="90" rx="8" ry="15" transform="rotate(-30 0 90)" />
+       <ellipse cx="5" cy="70" rx="8" ry="15" transform="rotate(30 5 70)" />
+       <ellipse cx="10" cy="50" rx="8" ry="15" transform="rotate(-20 10 50)" />
+       <ellipse cx="15" cy="30" rx="8" ry="15" transform="rotate(20 15 30)" />
+       <ellipse cx="20" cy="10" rx="8" ry="15" transform="rotate(0 20 10)" />
+    </g>
+
+    <!-- Branch 3 -->
+    <g transform="translate(100,300) rotate(60) scale(0.9)" filter="url(#watercolor)">
+       <path d="M0,100 Q0,50 20,0" stroke="#5F7565" stroke-width="2" fill="none" />
+       <ellipse cx="0" cy="90" rx="8" ry="15" transform="rotate(-30 0 90)" />
+       <ellipse cx="5" cy="70" rx="8" ry="15" transform="rotate(30 5 70)" />
+       <ellipse cx="10" cy="50" rx="8" ry="15" transform="rotate(-20 10 50)" />
+       <ellipse cx="15" cy="30" rx="8" ry="15" transform="rotate(20 15 30)" />
+       <ellipse cx="20" cy="10" rx="8" ry="15" transform="rotate(0 20 10)" />
+    </g>
+    
+    <!-- Branch 4 -->
+    <g transform="translate(320,50) rotate(120) scale(0.7)" filter="url(#watercolor)">
+       <path d="M0,100 Q0,50 20,0" stroke="#5F7565" stroke-width="2" fill="none" />
+       <ellipse cx="0" cy="90" rx="8" ry="15" transform="rotate(-30 0 90)" />
+       <ellipse cx="5" cy="70" rx="8" ry="15" transform="rotate(30 5 70)" />
+       <ellipse cx="10" cy="50" rx="8" ry="15" transform="rotate(-20 10 50)" />
+       <ellipse cx="15" cy="30" rx="8" ry="15" transform="rotate(20 15 30)" />
+       <ellipse cx="20" cy="10" rx="8" ry="15" transform="rotate(0 20 10)" />
+    </g>
+  </g>
+</svg>
