@@ -3,7 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Hannah & Paul - Wedding RSVP</title>
+    <title>Hannah &amp; Paul — February 7, 2027 | Wedding RSVP</title>
+    <meta
+      name="description"
+      content="Join Hannah & Paul as they celebrate their wedding on Sunday, February 7, 2027 at Casa Salome. View event details, attire guide, gallery, and RSVP online."
+    />
+    <link rel="icon" type="image/png" href="./img/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
       rel="stylesheet"
@@ -15,19 +26,105 @@
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <header class="hero-section position-relative overflow-hidden">
-      <video autoplay muted loop playsinline class="hero-video">
-        <source src="./img/hero.mp4" type="video/mp4">
-      </video>
+    <!-- Floating Glass Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top site-nav" id="siteNav" aria-label="Primary Navigation">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#top" aria-label="Hannah and Paul Home">
+          <img src="./img/logo.png" alt="Hannah &amp; Paul Logo" class="brand-logo" />
+        </a>
+        <button
+          class="navbar-toggler border-0 shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+          aria-controls="navMenu"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <i class="bi bi-list fs-2"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav mx-auto gap-lg-2 my-3 my-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#story">Story</a></li>
+            <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="#details">Details</a></li>
+            <li class="nav-item"><a class="nav-link" href="#attire">Attire</a></li>
+            <li class="nav-item"><a class="nav-link" href="#entourage">Entourage</a></li>
+            <li class="nav-item"><a class="nav-link" href="#faq">FAQs</a></li>
+          </ul>
+          <div class="d-flex align-items-center gap-2 gap-lg-3 flex-wrap">
+            <div class="theme-switcher" role="group" aria-label="Theme Switcher">
+              <button
+                type="button"
+                class="theme-dot active"
+                data-theme-choice="champagne"
+                title="Champagne Rose Theme"
+                aria-label="Champagne Rose Theme"
+              ></button>
+              <button
+                type="button"
+                class="theme-dot"
+                data-theme-choice="slate"
+                title="Slate Blue Theme"
+                aria-label="Slate Blue Theme"
+              ></button>
+              <button
+                type="button"
+                class="theme-dot"
+                data-theme-choice="midnight"
+                title="Midnight Gold Theme"
+                aria-label="Midnight Gold Theme"
+              ></button>
+              <button
+                type="button"
+                class="theme-dot"
+                data-theme-choice="vintage"
+                title="Classic Vintage Theme"
+                aria-label="Classic Vintage Theme"
+              ></button>
+            </div>
+            <a href="#rsvp" class="btn btn-rose btn-pill px-4">RSVP Now</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Editorial Hero -->
+    <header id="top" class="hero-section position-relative overflow-hidden">
+      <div class="hero-split" aria-hidden="true">
+        <div class="hero-pane hero-pane--left">
+          <img
+            src="./img/hero/hero-modern.jpg"
+            alt="Hannah and Paul in modern Filipiniana attire"
+            class="hero-photo"
+          />
+        </div>
+        <div class="hero-pane hero-pane--right">
+          <img
+            src="./img/hero/hero-classic.jpg"
+            alt="Hannah and Paul in classic vintage attire"
+            class="hero-photo"
+          />
+        </div>
+      </div>
       <div id="tsparticles" class="particles-layer"></div>
       <div class="hero-overlay"></div>
+
       <div class="container hero-content text-center text-white">
-        <p class="eyebrow text-uppercase mb-2">You are invited</p>
-        <h1 class="display-3 fw-semibold mb-3">Hannah & Paul</h1>
-        <p class="lead mb-4">Sunday, June 7, 2026 · Casa Salome</p>
+        <img src="./img/logo.png" alt="Hannah &amp; Paul Monogram" class="hero-logo mb-3" />
+        <div><span class="hero-badge mb-3">We&rsquo;re Getting Married</span></div>
+        <h1 class="hero-title mb-3">Hannah <span>&amp;</span> Paul</h1>
+        <p class="hero-subtitle mb-4">
+          Sunday, February 7, 2027 &middot; Casa Salome
+        </p>
+
         <div class="countdown-wrapper mx-auto mb-4">
-          <p class="text-uppercase small fw-semibold mb-3">Countdown to our wedding</p>
-          <div class="countdown d-flex justify-content-center gap-3 flex-wrap" role="timer" aria-live="polite">
+          <p class="countdown-eyebrow mb-3">Countdown to Forever</p>
+          <div
+            class="countdown d-flex justify-content-center gap-2 gap-sm-3 flex-wrap"
+            role="timer"
+            aria-live="polite"
+          >
             <div class="countdown-item">
               <span class="countdown-value" id="countdownDays">0</span>
               <span class="countdown-label">Days</span>
@@ -45,71 +142,411 @@
               <span class="countdown-label">Seconds</span>
             </div>
           </div>
-          <p class="countdown-time mb-0">June 7, 2026 · 4:00 PM</p>
+          <p class="countdown-time mt-3 mb-0">Ceremony at 4:00 PM &middot; Reception Follows</p>
         </div>
-        <a href="#rsvp" class="btn btn-primary btn-lg shadow-sm">RSVP Now</a>
+
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+          <a href="#rsvp" class="btn btn-rose btn-lg btn-pill px-4 shadow-sm">
+            Confirm Attendance
+          </a>
+          <a href="#gallery" class="btn btn-glass btn-lg btn-pill px-4">
+            View Our Photos
+          </a>
+        </div>
       </div>
+
+      <a href="#story" class="scroll-indicator" aria-label="Scroll to our story">
+        <i class="bi bi-chevron-down"></i>
+      </a>
     </header>
 
     <main>
+      <!-- Our Story -->
       <section id="story" class="section-space">
         <div class="container">
-          <div class="row align-items-center g-4">
-            <div class="col-lg-6">
-              <div class="story-card p-4 p-lg-5 h-100">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-6 reveal">
+              <div class="editorial-card p-4 p-lg-5 h-100">
+                <span class="section-kicker">Our Journey</span>
                 <h2 class="section-title mb-3">Our Story</h2>
-                <p class="text-muted mb-3">
+                <p class="text-body-muted mb-3">
                   We met on a rainy afternoon at a cozy bookstore and bonded over a shared love of travel,
-                  jazz, and handwritten letters. Over the years, our adventures have taken us from the
-                  cobblestone streets of Lisbon to the quiet vineyards of Napa.
+                  jazz, and handwritten letters. Over the years, our adventures have taken us from quiet
+                  coffee mornings to unforgettable milestones together.
                 </p>
-                <p class="text-muted mb-0">
+                <p class="text-body-muted mb-0">
                   We cannot wait to celebrate this next chapter with the people we love most. Thank you for
                   being part of our journey.
                 </p>
 
-                <div class="timeline mt-5">
-                  <div class="row text-center g-2">
-                    <div class="col-4">
-                      <div class="timeline-icon mx-auto mb-3">
-                        <i class="bi bi-heart-fill fs-2 text-rose"></i>
-                      </div>
-                      <h6 class="fw-bold small text-uppercase mb-1">January 21, 2019</h6>
-                      <p class="small text-muted mb-0">We Started</p>
+                <div class="milestone-grid mt-5 pt-4">
+                  <div class="milestone-item">
+                    <div class="milestone-icon">
+                      <i class="bi bi-heart-fill"></i>
                     </div>
-                    <div class="col-4">
-                      <div class="timeline-icon mx-auto mb-3">
-                        <i class="bi bi-gem fs-2 text-rose"></i>
-                      </div>
-                      <h6 class="fw-bold small text-uppercase mb-1">May 24, 2025</h6>
-                      <p class="small text-muted mb-0">The Proposal</p>
+                    <h6 class="milestone-date">Jan 21, 2019</h6>
+                    <p class="milestone-label mb-0">We Started</p>
+                  </div>
+                  <div class="milestone-item">
+                    <div class="milestone-icon">
+                      <i class="bi bi-gem"></i>
                     </div>
-                    <div class="col-4">
-                      <div class="timeline-icon mx-auto mb-3">
-                        <i class="bi bi-calendar-heart fs-2 text-rose"></i>
-                      </div>
-                      <h6 class="fw-bold small text-uppercase mb-1">June 7, 2026</h6>
-                      <p class="small text-muted mb-0">Our Wedding</p>
+                    <h6 class="milestone-date">May 24, 2025</h6>
+                    <p class="milestone-label mb-0">The Proposal</p>
+                  </div>
+                  <div class="milestone-item">
+                    <div class="milestone-icon">
+                      <i class="bi bi-calendar-heart"></i>
                     </div>
+                    <h6 class="milestone-date">Feb 7, 2027</h6>
+                    <p class="milestone-label mb-0">Our Wedding</p>
                   </div>
                 </div>
               </div>
             </div>
-            <div class="col-lg-6">
-              <div class="row g-3">
-                <div class="col-6">
-                  <div class="photo-card h-100">
-                    <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=700&q=80" alt="Couple laughing together" />
-                  </div>
+
+            <div class="col-lg-6 reveal">
+              <div class="story-collage">
+                <div class="collage-item collage-tall">
+                  <img
+                    src="./img/my-images/web/modern/IMG_001339_0.jpg"
+                    alt="Hannah and Paul modern portrait"
+                    loading="lazy"
+                    decoding="async"
+                  />
                 </div>
-                <div class="col-6">
-                  <div class="photo-card h-100">
-                    <img src="https://images.unsplash.com/photo-1487412912498-0447578fcca8?auto=format&fit=crop&w=700&q=80" alt="Engagement celebration" />
-                  </div>
+                <div class="collage-item collage-top">
+                  <img
+                    src="./img/my-images/web/classic/IMG_000720_0.jpg"
+                    alt="Hannah and Paul classic portrait"
+                    loading="lazy"
+                    decoding="async"
+                  />
                 </div>
-                <div class="col-12">
-                  <div class="photo-card">
-                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80" alt="Wedding setting with flowers" />
+                <div class="collage-item collage-wide">
+                  <img
+                    src="./img/my-images/web/modern/IMG_001053_0.jpg"
+                    alt="Hannah and Paul together"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Couple Prenup Gallery (Modern & Classic) -->
+      <section id="gallery" class="section-space section-tint">
+        <div class="container">
+          <div class="text-center mb-4 reveal">
+            <span class="section-kicker">Modern &amp; Classic</span>
+            <h2 class="section-title mb-2">Captured Moments</h2>
+            <p class="text-body-muted mx-auto" style="max-width: 540px;">
+              A collection of our favorite moments together&mdash;blending timeless classic elegance and modern warmth.
+            </p>
+          </div>
+
+          <!-- Filter Pills -->
+          <div class="d-flex justify-content-center gap-2 mb-5 reveal" role="tablist" aria-label="Gallery style filter">
+            <button type="button" class="filter-pill active" data-filter="all">All (7)</button>
+            <button type="button" class="filter-pill" data-filter="modern">Modern (4)</button>
+            <button type="button" class="filter-pill" data-filter="classic">Classic (3)</button>
+          </div>
+
+          <!-- Bento Photo Grid -->
+          <div class="gallery-bento reveal" id="coupleGallery">
+            <figure
+              class="gallery-card gallery-card--landscape"
+              data-category="modern"
+              data-src="./img/my-images/web/modern/IMG_001053_0.jpg"
+              data-caption="Modern Series · 01"
+              tabindex="0"
+            >
+              <img
+                src="./img/my-images/web/modern/IMG_001053_0.jpg"
+                alt="Hannah and Paul modern shoot 1"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="gallery-tag">Modern</span>
+              <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+            </figure>
+
+            <figure
+              class="gallery-card gallery-card--portrait"
+              data-category="classic"
+              data-src="./img/my-images/web/classic/IMG_000720_0.jpg"
+              data-caption="Classic Series · 01"
+              tabindex="0"
+            >
+              <img
+                src="./img/my-images/web/classic/IMG_000720_0.jpg"
+                alt="Hannah and Paul classic shoot 1"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="gallery-tag">Classic</span>
+              <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+            </figure>
+
+            <figure
+              class="gallery-card gallery-card--portrait"
+              data-category="modern"
+              data-src="./img/my-images/web/modern/IMG_001339_0.jpg"
+              data-caption="Modern Series · 02"
+              tabindex="0"
+            >
+              <img
+                src="./img/my-images/web/modern/IMG_001339_0.jpg"
+                alt="Hannah and Paul modern shoot 2"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="gallery-tag">Modern</span>
+              <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+            </figure>
+
+            <figure
+              class="gallery-card gallery-card--landscape"
+              data-category="classic"
+              data-src="./img/my-images/web/classic/IMG_001545_0.jpg"
+              data-caption="Classic Series · 02"
+              tabindex="0"
+            >
+              <img
+                src="./img/my-images/web/classic/IMG_001545_0.jpg"
+                alt="Hannah and Paul classic shoot 2"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="gallery-tag">Classic</span>
+              <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+            </figure>
+
+            <figure
+              class="gallery-card gallery-card--portrait"
+              data-category="modern"
+              data-src="./img/my-images/web/modern/IMG_002852_0.jpg"
+              data-caption="Modern Series · 03"
+              tabindex="0"
+            >
+              <img
+                src="./img/my-images/web/modern/IMG_002852_0.jpg"
+                alt="Hannah and Paul modern shoot 3"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="gallery-tag">Modern</span>
+              <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+            </figure>
+
+            <figure
+              class="gallery-card gallery-card--landscape"
+              data-category="modern"
+              data-src="./img/my-images/web/modern/IMG_002432_0.jpg"
+              data-caption="Modern Series · 04"
+              tabindex="0"
+            >
+              <img
+                src="./img/my-images/web/modern/IMG_002432_0.jpg"
+                alt="Hannah and Paul modern shoot 4"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="gallery-tag">Modern</span>
+              <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+            </figure>
+
+            <figure
+              class="gallery-card gallery-card--portrait"
+              data-category="classic"
+              data-src="./img/my-images/web/classic/IMG_002059_0.jpg"
+              data-caption="Classic Series · 03"
+              tabindex="0"
+            >
+              <img
+                src="./img/my-images/web/classic/IMG_002059_0.jpg"
+                alt="Hannah and Paul classic shoot 3"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="gallery-tag">Classic</span>
+              <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Event Details -->
+      <section id="details" class="section-space">
+        <div class="container">
+          <div class="text-center mb-5 reveal">
+            <span class="section-kicker">The Celebration</span>
+            <h2 class="section-title mb-2">Event Details</h2>
+            <p class="text-body-muted">Everything you need to plan your day with us.</p>
+          </div>
+
+          <div class="modern-timeline reveal">
+            <!-- Item 1: Venue -->
+            <div class="timeline-row">
+              <div class="timeline-node" aria-hidden="true">
+                <i class="bi bi-geo-alt"></i>
+              </div>
+              <div class="timeline-panel editorial-card">
+                <span class="timeline-pill">Venue</span>
+                <h3 class="h4 fw-semibold mb-1">Casa Salome</h3>
+                <p class="text-body-muted small mb-0">Ceremony &amp; Reception</p>
+              </div>
+            </div>
+
+            <!-- Item 2: Date -->
+            <div class="timeline-row">
+              <div class="timeline-node" aria-hidden="true">
+                <i class="bi bi-calendar-heart"></i>
+              </div>
+              <div class="timeline-panel editorial-card">
+                <span class="timeline-pill">Wedding Date</span>
+                <h3 class="h4 fw-semibold mb-1">February 7, 2027</h3>
+                <p class="text-body-muted small mb-0">Sunday Afternoon</p>
+              </div>
+            </div>
+
+            <!-- Item 3: 3:00 PM Arrival -->
+            <div class="timeline-row">
+              <div class="timeline-node" aria-hidden="true">
+                <i class="bi bi-clock-history"></i>
+              </div>
+              <div class="timeline-panel editorial-card">
+                <span class="timeline-pill">3:00 PM</span>
+                <h3 class="h4 fw-semibold mb-1">Guest Arrival</h3>
+                <p class="text-body-muted small mb-0">Registration &amp; welcome drinks</p>
+              </div>
+            </div>
+
+            <!-- Item 4: 4:00 PM Ceremony -->
+            <div class="timeline-row">
+              <div class="timeline-node" aria-hidden="true">
+                <i class="bi bi-gem"></i>
+              </div>
+              <div class="timeline-panel editorial-card">
+                <span class="timeline-pill">4:00 PM</span>
+                <h3 class="h4 fw-semibold mb-1">The Ceremony</h3>
+                <p class="text-body-muted small mb-0">Exchange of vows</p>
+              </div>
+            </div>
+
+            <!-- Item 5: 6:30 PM Reception -->
+            <div class="timeline-row">
+              <div class="timeline-node" aria-hidden="true">
+                <i class="bi bi-cup-straw"></i>
+              </div>
+              <div class="timeline-panel editorial-card">
+                <span class="timeline-pill">6:30 PM</span>
+                <h3 class="h4 fw-semibold mb-1">Reception</h3>
+                <p class="text-body-muted small mb-0">Dinner, toasts &amp; celebration</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Attire Guide -->
+      <section id="attire" class="section-space section-tint">
+        <div class="container">
+          <div class="text-center mb-5 reveal">
+            <span class="section-kicker">Dress Code</span>
+            <h2 class="section-title mb-2">Attire Guide</h2>
+            <p class="text-body-muted">We kindly request our guests to dress in our wedding palette.</p>
+          </div>
+
+          <!-- 3 Columns: Clipart Attire Cards -->
+          <div class="row g-4 align-items-stretch mb-4 reveal">
+            <!-- Principal Sponsors -->
+            <div class="col-lg-4">
+              <div class="editorial-card p-4 text-center h-100 d-flex flex-column">
+                <h3 class="h4 fw-semibold mb-4">For Principal Sponsors</h3>
+                <div class="attire-image-wrapper mb-4 mx-auto">
+                  <img
+                    src="./img/NinongNinang.png"
+                    alt="Ninong and Ninang Attire"
+                    class="img-fluid"
+                    loading="lazy"
+                  />
+                </div>
+                <p class="text-body-muted small mb-0 mt-auto">
+                  Our Principal Sponsors are invited to grace the celebration in traditional Filipino formal wear.
+                  Ninongs may come in a classic Barong Tagalog, while Ninangs are invited to wear a timeless Filipiniana.
+                </p>
+              </div>
+            </div>
+
+            <!-- Bridesmaids -->
+            <div class="col-lg-4">
+              <div class="editorial-card p-4 text-center h-100 d-flex flex-column">
+                <h3 class="h4 fw-semibold mb-4">For Bridesmaids</h3>
+                <div class="attire-image-wrapper mb-4 mx-auto">
+                  <img
+                    src="./img/my-images/abay/Bridesmaids.png"
+                    alt="Bridesmaids Attire Guide"
+                    class="img-fluid"
+                    loading="lazy"
+                  />
+                </div>
+                <p class="text-body-muted small mb-0 mt-auto">
+                  Our bridesmaids will bring soft romance to the celebration in coordinated formal silhouettes
+                  tailored to complement our wedding palette.
+                </p>
+              </div>
+            </div>
+
+            <!-- Groomsmen -->
+            <div class="col-lg-4">
+              <div class="editorial-card p-4 text-center h-100 d-flex flex-column">
+                <h3 class="h4 fw-semibold mb-4">For Groomsmen</h3>
+                <div class="attire-image-wrapper mb-4 mx-auto">
+                  <img
+                    src="./img/my-images/abay/Groomsmen.png"
+                    alt="Groomsmen Attire Guide"
+                    class="img-fluid"
+                    loading="lazy"
+                  />
+                </div>
+                <p class="text-body-muted small mb-0 mt-auto">
+                  Our groomsmen will stand beside the groom in crisp, tailored formal wear designed to match
+                  the timeless and modern spirit of the day.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Solo Column: For Guests -->
+          <div class="row justify-content-center reveal">
+            <div class="col-12">
+              <div class="editorial-card p-4 p-lg-5 text-center">
+                <h3 class="h4 fw-semibold mb-3">For Guests</h3>
+                <p class="text-body-muted mx-auto mb-4" style="max-width: 680px;">
+                  To create a harmonious and elegant atmosphere, we kindly encourage our guests to wear formal or
+                  semi-formal outfits inspired by these soft, refined shades. Feel free to choose any style you like&mdash;these
+                  colors will beautifully complement the celebration.
+                </p>
+                <div class="d-flex justify-content-center gap-4 flex-wrap">
+                  <div class="swatch-item">
+                    <div class="color-swatch" style="background-color: #63748E;" title="Slate Blue"></div>
+                    <span class="swatch-label">Slate Blue</span>
+                  </div>
+                  <div class="swatch-item">
+                    <div class="color-swatch" style="background-color: #7D98B3;" title="Dusty Blue"></div>
+                    <span class="swatch-label">Dusty Blue</span>
+                  </div>
+                  <div class="swatch-item">
+                    <div class="color-swatch" style="background-color: #C49E91;" title="Dusty Rose"></div>
+                    <span class="swatch-label">Dusty Rose</span>
+                  </div>
+                  <div class="swatch-item">
+                    <div class="color-swatch" style="background-color: #E2C6C2;" title="Blush Pink"></div>
+                    <span class="swatch-label">Blush Pink</span>
                   </div>
                 </div>
               </div>
@@ -118,300 +555,367 @@
         </div>
       </section>
 
-      <section id="details" class="section-space section-tint">
-        <div class="container">
-          <div class="text-center mb-5">
-            <h2 class="section-title mb-3">Event Details</h2>
-            <p class="text-muted">Everything you need to plan your weekend with us.</p>
-          </div>
-          <div class="row g-4 justify-content-center">
-             <div class="col-lg-10">
-                <div class="timeline-vertical text-center">
-                   <!-- Venue -->
-                   <div class="timeline-item">
-                      <div class="timeline-icon-wrapper">
-                         <div class="icon-circle mx-auto fs-3" style="width: 100%; height: 100%;">
-                            <i class="bi bi-geo-alt"></i>
-                         </div>
-                      </div>
-                      <div class="timeline-content">
-                          <h4 class="h5 fw-bold mb-1">Venue</h4>
-                          <p class="text-muted text-uppercase small letter-spacing-2 mb-0">Casa Salome</p>
-                      </div>
-                   </div>
-
-                   <!-- Date -->
-                   <div class="timeline-item">
-                      <div class="timeline-icon-wrapper">
-                         <div class="icon-circle mx-auto fs-3" style="width: 100%; height: 100%;">
-                            <i class="bi bi-calendar-heart"></i>
-                         </div>
-                      </div>
-                      <div class="timeline-content">
-                          <h4 class="h5 fw-bold mb-1">Date</h4>
-                          <p class="text-muted text-uppercase small letter-spacing-2 mb-0">June 7, 2026</p>
-                      </div>
-                   </div>
-
-                   <!-- 3:00 PM Arrival -->
-                   <div class="timeline-item">
-                      <div class="timeline-icon-wrapper">
-                         <div class="icon-circle mx-auto fs-3" style="width: 100%; height: 100%;">
-                            <i class="bi bi-clock-history"></i>
-                         </div>
-                      </div>
-                      <div class="timeline-content">
-                          <h4 class="h5 fw-bold mb-1">3:00 PM</h4>
-                          <p class="text-muted text-uppercase small letter-spacing-2 mb-0">Arrival</p>
-                      </div>
-                   </div>
-
-                   <!-- 4:00 PM Ceremony -->
-                   <div class="timeline-item">
-                      <div class="timeline-icon-wrapper">
-                         <div class="icon-circle mx-auto fs-3" style="width: 100%; height: 100%;">
-                            <i class="bi bi-gem"></i>
-                         </div>
-                      </div>
-                      <div class="timeline-content">
-                          <h4 class="h5 fw-bold mb-1">4:00 PM</h4>
-                          <p class="text-muted text-uppercase small letter-spacing-2 mb-0">Ceremony</p>
-                      </div>
-                   </div>
-
-                   <!-- 6:30 PM Reception -->
-                   <div class="timeline-item">
-                      <div class="timeline-icon-wrapper">
-                         <div class="icon-circle mx-auto fs-3" style="width: 100%; height: 100%;">
-                            <i class="bi bi-cup-straw"></i>
-                         </div>
-                      </div>
-                      <div class="timeline-content">
-                          <h4 class="h5 fw-bold mb-1">6:30 PM</h4>
-                          <p class="text-muted text-uppercase small letter-spacing-2 mb-0">Reception</p>
-                      </div>
-                   </div>
-                </div>
-             </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="attire" class="section-space">
-        <div class="container">
-          <div class="text-center mb-5">
-            <h2 class="section-title mb-3">Attire Guide</h2>
-            <p class="text-muted">We kindly request our guests to dress in our wedding palette.</p>
-          </div>
-          
-          <div class="row g-5">
-             <!-- Ninong & Ninang -->
-             <div class="col-lg-6">
-                <div class="attire-card p-4 p-lg-5 text-center h-100">
-                   <h3 class="h4 mb-4 fw-bold">For Principal Sponsors</h3>
-                   <div class="attire-image-wrapper mb-4 shadow-sm rounded-3 overflow-hidden mx-auto" style="max-width: 400px;">
-                      <img src="./img/NinongNinang.png" alt="Ninong and Ninang Attire" class="img-fluid w-100">
-                   </div>
-                   <p class="text-muted small mt-2">Our Principal Sponsors are invited to grace the celebration in traditional Filipino formal wear. Ninongs may come in a classic Barong Tagalog, while Ninangs are invited to wear a timeless Filipiniana. These traditional pieces highlight the elegance of our culture and honor the special role you hold in our wedding.</p>
-                </div>
-             </div>
-  
-             <!-- Guest Palette -->
-             <div class="col-lg-6">
-                <div class="attire-card p-4 p-lg-5 text-center h-100">
-                   <h3 class="h4 mb-4 fw-bold">For Guest</h3>
-                   <p class="text-muted mb-5">To create a harmonious and elegant atmosphere, we kindly encourage our guests to wear outfits inspired by these soft, refined shades. Feel free to choose any style you like — these colors will beautifully complement the celebration.</p>
-                   <div class="d-flex justify-content-center gap-4 flex-wrap">
-                      <div class="color-swatch" style="background-color: #5D6D7E;" title="Slate Blue"></div>
-                      <div class="color-swatch" style="background-color: #85929E;" title="Light Slate"></div>
-                      <div class="color-swatch" style="background-color: #C69C8E;" title="Dusty Rose"></div>
-                      <div class="color-swatch" style="background-color: #EBD4D4;" title="Blush Pink"></div>
-                   </div>
-                </div>
-             </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="entourage" class="section-space section-tint">
+      <!-- The Entourage -->
+      <section id="entourage" class="section-space">
         <div class="container text-center">
-          <div class="mb-5">
-            <h2 class="section-title mb-3">The Entourage</h2>
-            <p class="text-muted">Honoring those who stand with us.</p>
+          <div class="mb-5 reveal">
+            <span class="section-kicker">With Gratitude</span>
+            <h2 class="section-title mb-2">The Entourage</h2>
+            <p class="text-body-muted">Honoring those who stand with us.</p>
           </div>
 
           <!-- Officiating Minister -->
-          <div class="mb-5">
-             <h3 class="h4 fw-bold mb-2">Officiating Minister</h3>
-             <p class="text-muted">Pastor Felix T. Bas Jr.</p>
+          <div class="entourage-block mb-5 reveal">
+            <p class="entourage-role">Officiating Minister</p>
+            <p class="h5 fw-normal text-ink mb-0">Pastor Felix T. Bas Jr.</p>
           </div>
 
           <!-- Parents -->
-          <div class="row g-4 mb-5 justify-content-center">
-             <div class="col-md-6">
-                <h3 class="h4 fw-bold mb-3">Parents of the Bride</h3>
-                <p class="text-muted mb-0">Mrs. Pilipina B. Montemayor</p>
-                <p class="text-muted">Mr. Rodel V. Montemayor</p>
-             </div>
-             <div class="col-md-6">
-                <h3 class="h4 fw-bold mb-3">Parents of the Groom</h3>
-                <p class="text-muted mb-0">Mrs. Rosario R. Jimenez</p>
-                <p class="text-muted">Mr. Ricardo D. Jimenez</p>
-             </div>
+          <div class="row g-4 mb-5 justify-content-center reveal">
+            <div class="col-md-5">
+              <div class="editorial-card p-4 h-100">
+                <p class="entourage-role mb-2">Parents of the Bride</p>
+                <p class="text-body-muted mb-1">Mrs. Pilipina B. Montemayor</p>
+                <p class="text-body-muted mb-0">Mr. Rodel V. Montemayor</p>
+              </div>
+            </div>
+            <div class="col-md-5">
+              <div class="editorial-card p-4 h-100">
+                <p class="entourage-role mb-2">Parents of the Groom</p>
+                <p class="text-body-muted mb-1">Mrs. Rosario R. Jimenez</p>
+                <p class="text-body-muted mb-0">Mr. Ricardo D. Jimenez</p>
+              </div>
+            </div>
           </div>
 
           <!-- Principal Sponsors -->
-          <div class="mb-5">
-             <h3 class="h3 fw-bold mb-4">Principal Sponsors</h3>
-             <div class="row g-4 justify-content-center text-muted">
-                <div class="col-md-6 text-md-end">
-                   <p class="mb-1">Atty. Lady Anne B. Valencia-Sangalang</p>
-                   <p class="mb-1">Engr. Mari Anne B. Valencia-Revilla</p>
-                   <p class="mb-1">Mrs. Cherrylyn R. Magpantay</p>
-                   <p class="mb-1">Mrs. Analyn Santos</p>
-                   <p class="mb-1">Mrs. Margie L. Bayaborda</p>
-                   <p class="mb-1">Mrs. Emilyn B. Garcia</p>
-                   <p class="mb-1">Ms. Sheryl Jimenez</p>
-                   <p class="mb-1">Mrs. Louella Salenga</p>
-                   <p class="mb-1">Mrs. Ma. Theresa De Jesus</p>
-                </div>
-                <div class="col-md-6 text-md-start">
-                   <p class="mb-1">Engr. Kherwin-J B. Sangalang</p>
-                   <p class="mb-1">Engr. Einstein Pocholo B. Revilla</p>
-                   <p class="mb-1">Mr. Noelito C. Magpantay</p>
-                   <p class="mb-1">Cpt. Rodney Asentista</p>
-                   <p class="mb-1">Mr. Mario Limboc</p>
-                   <p class="mb-1">Mr. Herbert T. Mercado</p>
-                   <p class="mb-1">Mr. Edison Jimenez</p>
-                   <p class="mb-1">Mr. Arnel Garcia</p>
-                   <p class="mb-1">Mr. Florante Salunga</p>
-                </div>
-             </div>
+          <div class="editorial-card p-4 p-lg-5 mb-5 mx-auto reveal" style="max-width: 920px;">
+            <p class="entourage-role mb-4">Principal Sponsors</p>
+            <div class="row g-4 justify-content-center text-body-muted">
+              <div class="col-md-6 text-md-end">
+                <p class="mb-1">Atty. Lady Anne B. Valencia-Sangalang</p>
+                <p class="mb-1">Engr. Mari Anne B. Valencia-Revilla</p>
+                <p class="mb-1">Mrs. Cherrylyn R. Magpantay</p>
+                <p class="mb-1">Mrs. Analyn Santos</p>
+                <p class="mb-1">Mrs. Margie L. Bayaborda</p>
+                <p class="mb-1">Mrs. Emilyn B. Garcia</p>
+                <p class="mb-1">Ms. Sheryl Jimenez</p>
+                <p class="mb-1">Mrs. Louella Salenga</p>
+                <p class="mb-0">Mrs. Ma. Theresa De Jesus</p>
+              </div>
+              <div class="col-md-6 text-md-start">
+                <p class="mb-1">Engr. Kherwin-J B. Sangalang</p>
+                <p class="mb-1">Engr. Einstein Pocholo B. Revilla</p>
+                <p class="mb-1">Mr. Noelito C. Magpantay</p>
+                <p class="mb-1">Cpt. Rodney Asentista</p>
+                <p class="mb-1">Mr. Mario Limboc</p>
+                <p class="mb-1">Mr. Herbert T. Mercado</p>
+                <p class="mb-1">Mr. Edison Jimenez</p>
+                <p class="mb-1">Mr. Arnel Garcia</p>
+                <p class="mb-0">Mr. Florante Salunga</p>
+              </div>
+            </div>
           </div>
 
           <!-- Secondary Sponsors -->
-          <div class="mb-5">
-             <h3 class="h3 fw-bold mb-4">Secondary Sponsors</h3>
-             <div class="row g-4 justify-content-center">
-                <div class="col-md-4">
-                   <h4 class="h5 fw-bold mb-2">Candle</h4>
-                   <p class="text-muted mb-0">Aubrey R. Jimenez</p>
-                   <p class="text-muted">Edward R. Abistado</p>
+          <div class="mb-5 reveal">
+            <p class="entourage-role mb-4">Secondary Sponsors</p>
+            <div class="row g-4 justify-content-center">
+              <div class="col-md-4">
+                <div class="editorial-card p-4 h-100">
+                  <h4 class="h5 fw-semibold mb-2">Candle</h4>
+                  <p class="text-body-muted mb-1">Aubrey R. Jimenez</p>
+                  <p class="text-body-muted mb-0">Edward R. Abistado</p>
                 </div>
-                <div class="col-md-4">
-                   <h4 class="h5 fw-bold mb-2">Cord</h4>
-                   <p class="text-muted mb-0">Alyssa Eunice Castro</p>
-                   <p class="text-muted">Archt. Jon Bernard T. Bajet</p>
+              </div>
+              <div class="col-md-4">
+                <div class="editorial-card p-4 h-100">
+                  <h4 class="h5 fw-semibold mb-2">Cord</h4>
+                  <p class="text-body-muted mb-1">Alyssa Eunice Castro</p>
+                  <p class="text-body-muted mb-0">Archt. Jon Bernard T. Bajet</p>
                 </div>
-                <div class="col-md-4">
-                   <h4 class="h5 fw-bold mb-2">Veil</h4>
-                   <p class="text-muted mb-0">Jamielyn Shann B. Garcia</p>
-                   <p class="text-muted">John Exequiel Arañez</p>
+              </div>
+              <div class="col-md-4">
+                <div class="editorial-card p-4 h-100">
+                  <h4 class="h5 fw-semibold mb-2">Veil</h4>
+                  <p class="text-body-muted mb-1">Jamielyn Shann B. Garcia</p>
+                  <p class="text-body-muted mb-0">John Exequiel Ara&ntilde;ez</p>
                 </div>
-             </div>
+              </div>
+            </div>
           </div>
 
           <!-- Bridesmaids & Groomsmen -->
-          <div class="row g-4 mb-5 justify-content-center">
-             <div class="col-md-6">
-                <h3 class="h4 fw-bold mb-3">Bridesmaids</h3>
-                <div class="text-muted">
-                   <p class="mb-1">Aubrey R. Jimenez</p>
-                   <p class="mb-1">Alyssa Eunice Castro</p>
-                   <p class="mb-1">Marianne B. Canlapan</p>
-                   <p class="mb-1">Jamielyn Shann B. Garcia</p>
-                   <p class="mb-1">Airagene C. Gomez</p>
-                   <p class="mb-1">Noreen Cate P. Tanglao</p>
+          <div class="row g-4 mb-5 justify-content-center reveal">
+            <div class="col-md-5">
+              <div class="editorial-card p-4 h-100">
+                <p class="entourage-role mb-3">Bridesmaids</p>
+                <div class="text-body-muted">
+                  <p class="mb-1">Aubrey R. Jimenez</p>
+                  <p class="mb-1">Alyssa Eunice Castro</p>
+                  <p class="mb-1">Marianne B. Canlapan</p>
+                  <p class="mb-1">Jamielyn Shann B. Garcia</p>
+                  <p class="mb-1">Airagene C. Gomez</p>
+                  <p class="mb-0">Noreen Cate P. Tanglao</p>
                 </div>
-             </div>
-             <div class="col-md-6">
-                <h3 class="h4 fw-bold mb-3">Groomsmen</h3>
-                <div class="text-muted">
-                   <p class="mb-1">Reden Jimenez</p>
-                   <p class="mb-1">Archt. Jon Bernard T. Bajet</p>
-                   <p class="mb-1">Edward R. Abistado</p>
-                   <p class="mb-1">Jasper Ronulo</p>
-                   <p class="mb-1">John Exequiel Arañez</p>
-                   <p class="mb-1">Lance Anthony Jimenez</p>
+              </div>
+            </div>
+            <div class="col-md-5">
+              <div class="editorial-card p-4 h-100">
+                <p class="entourage-role mb-3">Groomsmen</p>
+                <div class="text-body-muted">
+                  <p class="mb-1">Reden Jimenez</p>
+                  <p class="mb-1">Archt. Jon Bernard T. Bajet</p>
+                  <p class="mb-1">Edward R. Abistado</p>
+                  <p class="mb-1">Jasper Ronulo</p>
+                  <p class="mb-1">John Exequiel Ara&ntilde;ez</p>
+                  <p class="mb-0">Lance Anthony Jimenez</p>
                 </div>
-             </div>
+              </div>
+            </div>
           </div>
 
           <!-- Bearers -->
-          <div class="row g-4 mb-5 justify-content-center">
-             <div class="col-md-4">
-                <h4 class="h5 fw-bold mb-2">Ring Bearer</h4>
-                <p class="text-muted">Seth Cayden B. Layug</p>
-             </div>
-             <div class="col-md-4">
-                <h4 class="h5 fw-bold mb-2">Coin Bearer</h4>
-                <p class="text-muted">Ellise Anne V. Revilla</p>
-             </div>
-             <div class="col-md-4">
-                <h4 class="h5 fw-bold mb-2">Bible Bearer</h4>
-                <p class="text-muted">Renzo J. Padit</p>
-             </div>
+          <div class="row g-4 mb-5 justify-content-center reveal">
+            <div class="col-md-4">
+              <div class="editorial-card p-4 h-100">
+                <p class="entourage-role mb-2">Ring Bearer</p>
+                <p class="text-body-muted mb-0">Seth Cayden B. Layug</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="editorial-card p-4 h-100">
+                <p class="entourage-role mb-2">Coin Bearer</p>
+                <p class="text-body-muted mb-0">Ellise Anne V. Revilla</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="editorial-card p-4 h-100">
+                <p class="entourage-role mb-2">Bible Bearer</p>
+                <p class="text-body-muted mb-0">Renzo J. Padit</p>
+              </div>
+            </div>
           </div>
 
           <!-- Flower Girls & Ushers -->
-          <div class="row g-4 justify-content-center">
-             <div class="col-md-6">
-                <h3 class="h4 fw-bold mb-3">Flower Girls</h3>
-                <div class="text-muted">
-                   <p class="mb-1">Ariana Katrine L. Arañez</p>
-                   <p class="mb-1">Prielle Anne V. Revilla</p>
-                   <p class="mb-1">Miracle Anne V. Sangalang</p>
+          <div class="row g-4 justify-content-center reveal">
+            <div class="col-md-5">
+              <div class="editorial-card p-4 h-100">
+                <p class="entourage-role mb-3">Flower Girls</p>
+                <div class="text-body-muted">
+                  <p class="mb-1">Ariana Katrine L. Ara&ntilde;ez</p>
+                  <p class="mb-1">Prielle Anne V. Revilla</p>
+                  <p class="mb-0">Miracle Anne V. Sangalang</p>
                 </div>
-             </div>
-             <div class="col-md-6">
-                <h3 class="h4 fw-bold mb-3">Ushers</h3>
-                <div class="text-muted">
-                   <p class="mb-1">Gideon V. Sangalang</p>
-                   <p class="mb-1">Shon Franzen S. Soliman</p>
+              </div>
+            </div>
+            <div class="col-md-5">
+              <div class="editorial-card p-4 h-100">
+                <p class="entourage-role mb-3">Ushers</p>
+                <div class="text-body-muted">
+                  <p class="mb-1">Gideon V. Sangalang</p>
+                  <p class="mb-0">Shon Franzen S. Soliman</p>
                 </div>
-             </div>
+              </div>
+            </div>
           </div>
-
         </div>
       </section>
 
-      <section id="rsvp-gallery" class="section-space">
+      <!-- RSVP & Venue -->
+      <section id="rsvp" class="section-space section-tint">
         <div class="container">
-          <div class="text-center mb-5">
-            <h2 class="section-title mb-3">RSVP & Venue</h2>
-            <p class="text-muted mb-4">
-              Please respond by August 10, 2026. We are so excited to celebrate with you!
+          <div class="text-center mb-5 reveal">
+            <span class="section-kicker">Kindly Reply</span>
+            <h2 class="section-title mb-2">RSVP &amp; Venue</h2>
+            <p class="text-body-muted mb-0">
+              Please respond by <strong>January 7, 2027</strong>. We are so excited to celebrate with you!
             </p>
           </div>
-          <div class="row g-5">
-            <!-- Column 1: RSVP Form -->
+
+          <div class="row g-4 align-items-stretch reveal">
+            <!-- Custom RSVP Form -->
             <div class="col-lg-6">
-               <h3 class="h4 fw-bold mb-4 text-center">RSVP</h3>
-              <div class="form-card p-4 h-100">
-                <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfUNxZFe54V_fjm-ReQ_MgLW7XFnfsHsBXb5cHcxAc8H_Z1sg/viewform?embedded=true" width="100%" height="800" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+              <div class="editorial-card p-4 p-lg-5 h-100 d-flex flex-column justify-content-center">
+                <div class="mb-4">
+                  <span class="section-kicker mb-1">Reserve Your Seat</span>
+                  <h3 class="h3 fw-semibold mb-1">Online RSVP</h3>
+                  <p class="text-body-muted small mb-0">
+                    Kindly let us know if you can celebrate with us on February 7, 2027.
+                  </p>
+                </div>
+
+                <form id="rsvpForm" class="rsvp-form" novalidate>
+                  <div class="mb-3">
+                    <label for="rsvpName" class="form-label rsvp-label">Full Name *</label>
+                    <input
+                      type="text"
+                      class="form-control rsvp-input"
+                      id="rsvpName"
+                      name="fullName"
+                      placeholder="e.g. Juan Dela Cruz"
+                      required
+                    />
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="rsvpContact" class="form-label rsvp-label">Email or Mobile Number *</label>
+                    <input
+                      type="text"
+                      class="form-control rsvp-input"
+                      id="rsvpContact"
+                      name="contact"
+                      placeholder="e.g. juan@email.com or 0917 123 4567"
+                      required
+                    />
+                  </div>
+
+                  <div class="mb-3">
+                    <span class="form-label rsvp-label d-block mb-2">Will you be attending? *</span>
+                    <div class="row g-2">
+                      <div class="col-6">
+                        <input
+                          type="radio"
+                          class="btn-check"
+                          name="attendance"
+                          id="attendYes"
+                          value="Joyfully Accepts"
+                          checked
+                        />
+                        <label class="attendance-option w-100 text-center" for="attendYes">
+                          <i class="bi bi-heart-fill me-1"></i> Joyfully Accepts
+                        </label>
+                      </div>
+                      <div class="col-6">
+                        <input
+                          type="radio"
+                          class="btn-check"
+                          name="attendance"
+                          id="attendNo"
+                          value="Regretfully Declines"
+                        />
+                        <label class="attendance-option w-100 text-center" for="attendNo">
+                          <i class="bi bi-envelope-heart me-1"></i> Regretfully Declines
+                        </label>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3" id="guestsCountWrap">
+                    <label for="rsvpGuests" class="form-label rsvp-label">Number of Guests</label>
+                    <select class="form-select rsvp-input" id="rsvpGuests" name="guestsCount">
+                      <option value="1" selected>1 Guest</option>
+                      <option value="2">2 Guests</option>
+                      <option value="3">3 Guests</option>
+                      <option value="4">4 Guests</option>
+                    </select>
+                  </div>
+
+                  <div class="mb-4">
+                    <label for="rsvpMessage" class="form-label rsvp-label">Message for Hannah &amp; Paul</label>
+                    <textarea
+                      class="form-control rsvp-input"
+                      id="rsvpMessage"
+                      name="message"
+                      rows="3"
+                      placeholder="Write a short wish or note for the couple..."
+                    ></textarea>
+                  </div>
+
+                  <div class="alert alert-danger py-2 px-3 small d-none" id="rsvpError" role="alert"></div>
+
+                  <button type="submit" class="btn btn-rose btn-lg btn-pill w-100" id="rsvpSubmitBtn">
+                    <span class="btn-label">Send RSVP</span>
+                  </button>
+                </form>
+
+                <!-- Success State -->
+                <div id="rsvpSuccess" class="rsvp-success text-center d-none">
+                  <div class="rsvp-success-icon mx-auto mb-3">
+                    <i class="bi bi-check2-heart"></i>
+                  </div>
+                  <h4 class="h3 fw-semibold mb-2">Thank You!</h4>
+                  <p class="text-body-muted mb-4" id="rsvpSuccessText">
+                    Your RSVP has been recorded. We can&rsquo;t wait to celebrate with you on February 7, 2027!
+                  </p>
+                  <button type="button" class="btn btn-outline-rose btn-pill px-4" id="rsvpResetBtn">
+                    Submit Another Response
+                  </button>
+                </div>
               </div>
             </div>
 
-            <!-- Column 2: Venue Gallery -->
-            <div class="col-lg-6">
-              <div class="text-center mb-4">
-                <h3 class="h4 fw-bold mb-3">Venue Gallery</h3>
-                <p class="text-muted">A glimpse of our beautiful celebration spot.</p>
+            <!-- Venue Gallery + Scan & Go -->
+            <div class="col-lg-6 d-flex flex-column gap-4">
+              <div class="editorial-card p-4">
+                <div class="d-flex justify-content-between align-items-baseline mb-3">
+                  <div>
+                    <h3 class="h4 fw-semibold mb-1">Casa Salome</h3>
+                    <p class="text-body-muted small mb-0">A glimpse of our celebration venue.</p>
+                  </div>
+                </div>
+                <div class="row g-3">
+                  <div class="col-6">
+                    <div class="photo-card venue-thumb">
+                      <img
+                        src="./img/venue/old-filipino-feels.jpg"
+                        alt="Casa Salome heritage detail"
+                        loading="lazy"
+                      />
+                    </div>
+                  </div>
+                  <div class="col-6">
+                    <div class="photo-card venue-thumb">
+                      <img
+                        src="./img/venue/28f9e9d0f4fee056fe00a50ac21c21b8.jpg"
+                        alt="Casa Salome atmosphere"
+                        loading="lazy"
+                      />
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <div class="photo-card venue-wide">
+                      <img
+                        src="./img/venue/very-romantic-place.jpg"
+                        alt="Casa Salome romantic courtyard view"
+                        loading="lazy"
+                      />
+                    </div>
+                  </div>
+                </div>
               </div>
-              <div class="row g-3">
-                <div class="col-6">
-                  <div class="photo-card h-100">
-                    <img src="./img/venue/old-filipino-feels.jpg" alt="Venue detail" class="img-fluid w-100 h-100" style="object-fit: cover;">
+
+              <!-- Scan & Go -->
+              <div class="editorial-card p-4">
+                <h3 class="h5 fw-semibold mb-3">Scan &amp; Go</h3>
+                <div class="row g-3">
+                  <div class="col-sm-6">
+                    <div class="qr-card d-flex align-items-center p-3 h-100">
+                      <img
+                        src="./img/qrcodes/googlemap-qr.png"
+                        alt="Google Map QR Code"
+                        class="qr-img flex-shrink-0"
+                        loading="lazy"
+                      />
+                      <div class="ms-3">
+                        <h4 class="h6 fw-semibold mb-1">Google Map</h4>
+                        <p class="text-body-muted small mb-0">Navigate to Casa Salome</p>
+                      </div>
+                    </div>
                   </div>
-                </div>
-                <div class="col-6">
-                  <div class="photo-card h-100">
-                    <img src="./img/venue/28f9e9d0f4fee056fe00a50ac21c21b8.jpg" alt="Venue atmosphere" class="img-fluid w-100 h-100" style="object-fit: cover;">
-                  </div>
-                </div>
-                <div class="col-12">
-                  <div class="photo-card">
-                    <img src="./img/venue/very-romantic-place.jpg" alt="Venue view" class="img-fluid w-100">
+                  <div class="col-sm-6">
+                    <div class="qr-card d-flex align-items-center p-3 h-100">
+                      <img
+                        src="./img/qrcodes/googleforms-qr.png"
+                        alt="Google Form QR Code"
+                        class="qr-img flex-shrink-0"
+                        loading="lazy"
+                      />
+                      <div class="ms-3">
+                        <h4 class="h6 fw-semibold mb-1">Google Form</h4>
+                        <p class="text-body-muted small mb-0">RSVP via mobile</p>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -420,90 +924,122 @@
         </div>
       </section>
 
-      <section id="scan-go" class="section-space section-tint">
-        <div class="container">
-            <div class="text-center mb-5">
-                <h3 class="section-title mb-3">Scan & Go</h3>
-                <p class="text-muted">Quick access to maps and RSVP.</p>
-            </div>
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <div class="d-flex flex-column flex-md-row gap-4 align-items-center justify-content-center">
-                        <!-- Google Map QR -->
-                        <div class="d-flex align-items-center bg-white p-3 rounded-4 shadow-sm w-100" style="max-width: 400px;">
-                           <div class="flex-shrink-0">
-                              <img src="./img/qrcodes/googlemap-qr.png" alt="Google Map QR" class="img-fluid" style="width: 100px; height: 100px;">
-                           </div>
-                           <div class="flex-grow-1 ms-3 text-start">
-                              <h5 class="fw-bold mb-1">Google Map</h5>
-                              <p class="text-muted small mb-0">Navigate to Casa Salome</p>
-                           </div>
-                        </div>
-
-                        <!-- Google Forms QR -->
-                        <div class="d-flex align-items-center bg-white p-3 rounded-4 shadow-sm w-100" style="max-width: 400px;">
-                           <div class="flex-shrink-0">
-                              <img src="./img/qrcodes/googleforms-qr.png" alt="Google Form QR" class="img-fluid" style="width: 100px; height: 100px;">
-                           </div>
-                           <div class="flex-grow-1 ms-3 text-start">
-                              <h5 class="fw-bold mb-1">Google Form</h5>
-                              <p class="text-muted small mb-0">RSVP Online</p>
-                           </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-      </section>
-
+      <!-- FAQs -->
       <section id="faq" class="section-space">
         <div class="container">
-          <div class="text-center mb-5">
-            <h2 class="section-title mb-3">FAQs</h2>
-            <p class="text-muted">Questions? We have answers.</p>
+          <div class="text-center mb-5 reveal">
+            <span class="section-kicker">Good to Know</span>
+            <h2 class="section-title mb-2">Frequently Asked Questions</h2>
+            <p class="text-body-muted">Questions? We have answers.</p>
           </div>
-          
-          <div class="row justify-content-center">
+
+          <div class="row justify-content-center reveal">
             <div class="col-lg-8">
-              <div class="d-flex flex-column gap-4">
-                <!-- FAQ 1 -->
-                <div class="faq-item p-4 rounded-3 shadow-sm border-start border-4 border-primary-subtle" style="background-color: rgba(255, 255, 255, 0.5);">
-                  <h4 class="h5 fw-bold mb-2 text-dark">May I bring a guest?</h4>
-                  <p class="text-muted mb-0">
-                    Please check your invitation for the number of reserved seats. While we’d love to celebrate with everyone, venue capacity and budget limitations mean we can only accommodate those explicitly invited.
-                  </p>
+              <div class="accordion modern-accordion" id="faqAccordion">
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button
+                      class="accordion-button"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faq1"
+                      aria-expanded="true"
+                      aria-controls="faq1"
+                    >
+                      May I bring a guest?
+                    </button>
+                  </h3>
+                  <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                      Please check your invitation for the number of reserved seats. While we&rsquo;d love to
+                      celebrate with everyone, venue capacity and seating arrangements mean we can only
+                      accommodate those explicitly invited.
+                    </div>
+                  </div>
                 </div>
 
-                <!-- FAQ 2 -->
-                <div class="faq-item p-4 rounded-3 shadow-sm border-start border-4 border-primary-subtle" style="background-color: rgba(255, 255, 255, 0.5);">
-                  <h4 class="h5 fw-bold mb-2 text-dark">Are children allowed?</h4>
-                  <p class="text-muted mb-0">
-                    We adore children, but this will be an adults-only celebration. The only exceptions are children who are part of the wedding party for the ceremony and reception.
-                  </p>
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faq2"
+                      aria-expanded="false"
+                      aria-controls="faq2"
+                    >
+                      Are children allowed?
+                    </button>
+                  </h3>
+                  <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                      We adore children, but this will be an adults-only celebration. The only exceptions are
+                      children who are part of the wedding party for the ceremony and reception.
+                    </div>
+                  </div>
                 </div>
 
-                <!-- FAQ 3 -->
-                <div class="faq-item p-4 rounded-3 shadow-sm border-start border-4 border-primary-subtle" style="background-color: rgba(255, 255, 255, 0.5);">
-                  <h4 class="h5 fw-bold mb-2 text-dark">Is there a seating plan?</h4>
-                  <p class="text-muted mb-0">
-                    Yes, we have arranged seating for all guests to ensure everyone is comfortable and seated with familiar faces. Our coordinators will be happy to help you find your assigned table.
-                  </p>
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faq3"
+                      aria-expanded="false"
+                      aria-controls="faq3"
+                    >
+                      Is there a seating plan?
+                    </button>
+                  </h3>
+                  <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                      Yes, we have arranged seating for all guests to ensure everyone is comfortable and seated
+                      with familiar faces. Our coordinators will be happy to help you find your assigned table.
+                    </div>
+                  </div>
                 </div>
 
-                <!-- FAQ 4 -->
-                <div class="faq-item p-4 rounded-3 shadow-sm border-start border-4 border-primary-subtle" style="background-color: rgba(255, 255, 255, 0.5);">
-                  <h4 class="h5 fw-bold mb-2 text-dark">What happens if I don't RSVP?</h4>
-                  <p class="text-muted mb-0">
-                    Unfortunately, we cannot guarantee a seat without an RSVP. Please confirm your attendance by December 21, 2025. If your plans change after RSVPing, kindly let us know immediately so we can adjust arrangements.
-                  </p>
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faq4"
+                      aria-expanded="false"
+                      aria-controls="faq4"
+                    >
+                      What happens if I don&rsquo;t RSVP?
+                    </button>
+                  </h3>
+                  <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                      Unfortunately, we cannot guarantee a seat without an RSVP. Please confirm your attendance by
+                      <strong>January 7, 2027</strong>. If your plans change after RSVPing, kindly let us know
+                      immediately so we can adjust arrangements.
+                    </div>
+                  </div>
                 </div>
 
-                <!-- FAQ 5 -->
-                <div class="faq-item p-4 rounded-3 shadow-sm border-start border-4 border-primary-subtle" style="background-color: rgba(255, 255, 255, 0.5);">
-                  <h4 class="h5 fw-bold mb-2 text-dark">Is parking available?</h4>
-                  <p class="text-muted mb-0">
-                    Yes, the venue provides a dedicated parking area with ample space for all guests.
-                  </p>
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faq5"
+                      aria-expanded="false"
+                      aria-controls="faq5"
+                    >
+                      Is parking available?
+                    </button>
+                  </h3>
+                  <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                      Yes, the venue provides a dedicated parking area with ample space for all guests.
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -512,11 +1048,34 @@
       </section>
     </main>
 
-    <footer class="footer text-center py-4">
+    <!-- Footer -->
+    <footer class="footer text-center py-5">
       <div class="container">
-        <p class="text-muted mb-0">With love, Olivia & James</p>
+        <img src="./img/logo.png" alt="Hannah &amp; Paul Logo" class="footer-logo mb-2" />
+        <p class="text-body-muted mb-2">With love, Hannah &amp; Paul</p>
+        <p class="small text-body-muted mb-3">Sunday, February 7, 2027 &middot; Casa Salome</p>
+        <a href="#top" class="back-to-top">
+          Back to top <i class="bi bi-arrow-up-short"></i>
+        </a>
       </div>
     </footer>
+
+    <!-- Gallery Lightbox Modal -->
+    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Photo Preview">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">
+        <i class="bi bi-x-lg"></i>
+      </button>
+      <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous photo">
+        <i class="bi bi-chevron-left"></i>
+      </button>
+      <div class="lightbox-stage">
+        <img src="" alt="" id="lightboxImg" />
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+      </div>
+      <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next photo">
+        <i class="bi bi-chevron-right"></i>
+      </button>
+    </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
