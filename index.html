@@ -94,14 +94,14 @@
       <div class="hero-split" aria-hidden="true">
         <div class="hero-pane hero-pane--left">
           <img
-            src="./img/hero/hero-modern.jpg"
+            src="./img/my-images/hero_1.jpg"
             alt="Hannah and Paul in modern Filipiniana attire"
             class="hero-photo"
           />
         </div>
         <div class="hero-pane hero-pane--right">
           <img
-            src="./img/hero/hero-classic.jpg"
+            src="./img/my-images/hero_2.jpg"
             alt="Hannah and Paul in classic vintage attire"
             class="hero-photo"
           />
@@ -170,13 +170,20 @@
                 <span class="section-kicker">Our Journey</span>
                 <h2 class="section-title mb-3">Our Story</h2>
                 <p class="text-body-muted mb-3">
-                  We met on a rainy afternoon at a cozy bookstore and bonded over a shared love of travel,
-                  jazz, and handwritten letters. Over the years, our adventures have taken us from quiet
-                  coffee mornings to unforgettable milestones together.
+                  We started out simply as friends in the same close-knit circle, brought together by a shared
+                  love for art and music. From wandering through our favorite art gallery to spontaneous
+                  singing and jamming sessions, those ordinary hangouts slowly became the highlight of our
+                  days.
+                </p>
+                <p class="text-body-muted mb-3">
+                  Somewhere along the way, we became each other&rsquo;s safest confidant&mdash;the person who knew
+                  every secret, every dream, and every story behind the laughter. With our art- and
+                  music-loving friends cheering us on and connecting our worlds, friendship quietly blossomed
+                  into something deeper.
                 </p>
                 <p class="text-body-muted mb-0">
-                  We cannot wait to celebrate this next chapter with the people we love most. Thank you for
-                  being part of our journey.
+                  Now, we cannot wait to celebrate this next chapter with the very people who helped bring us
+                  together. Thank you for being part of our journey.
                 </p>
 
                 <div class="milestone-grid mt-5 pt-4">
@@ -209,7 +216,7 @@
               <div class="story-collage">
                 <div class="collage-item collage-tall">
                   <img
-                    src="./img/my-images/web/modern/IMG_001339_0.jpg"
+                    src="./img/my-images/lightroom/Light Skin - PL07/Wedding portrait with natural balanced light.jpg"
                     alt="Hannah and Paul modern portrait"
                     loading="lazy"
                     decoding="async"
@@ -217,15 +224,23 @@
                 </div>
                 <div class="collage-item collage-top">
                   <img
-                    src="./img/my-images/web/classic/IMG_000720_0.jpg"
+                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_000720_0.jpg"
                     alt="Hannah and Paul classic portrait"
                     loading="lazy"
                     decoding="async"
                   />
                 </div>
-                <div class="collage-item collage-wide">
+                <div class="collage-item">
                   <img
-                    src="./img/my-images/web/modern/IMG_001053_0.jpg"
+                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_002059_0.jpg"
+                    alt="Hannah and Paul classic close-up"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="collage-item">
+                  <img
+                    src="./img/my-images/lightroom/Light Skin - PL07/IMG_001053_0.jpg"
                     alt="Hannah and Paul together"
                     loading="lazy"
                     decoding="async"
@@ -237,144 +252,274 @@
         </div>
       </section>
 
-      <!-- Couple Prenup Gallery (Modern & Classic) -->
+      <!-- Couple Prenup Gallery -->
       <section id="gallery" class="section-space section-tint">
         <div class="container">
-          <div class="text-center mb-4 reveal">
-            <span class="section-kicker">Modern &amp; Classic</span>
+          <div class="text-center mb-5 reveal">
+            <span class="section-kicker">Prenup Gallery</span>
             <h2 class="section-title mb-2">Captured Moments</h2>
-            <p class="text-body-muted mx-auto" style="max-width: 540px;">
-              A collection of our favorite moments together&mdash;blending timeless classic elegance and modern warmth.
+            <p class="text-body-muted mx-auto" style="max-width: 520px;">
+              A collection of our favorite moments together&mdash;timeless memories leading to forever.
             </p>
           </div>
 
-          <!-- Filter Pills -->
-          <div class="d-flex justify-content-center gap-2 mb-5 reveal" role="tablist" aria-label="Gallery style filter">
-            <button type="button" class="filter-pill active" data-filter="all">All (7)</button>
-            <button type="button" class="filter-pill" data-filter="modern">Modern (4)</button>
-            <button type="button" class="filter-pill" data-filter="classic">Classic (3)</button>
-          </div>
+          <!-- Grouped Editorial Gallery -->
+          <div class="gallery-groups reveal" id="coupleGallery">
+            <!-- Group 1 (Slider) -->
+            <div class="gallery-group" data-album="0">
+              <div class="gallery-slider-wrap">
+                <button
+                  type="button"
+                  class="gallery-slider-btn gallery-slider-btn--prev"
+                  data-dir="prev"
+                  aria-label="Previous photos"
+                >
+                  <i class="bi bi-chevron-left"></i>
+                </button>
+                <div class="gallery-slider-track" role="region" aria-label="Prenup photo slider">
+                <figure
+                  class="gallery-tile"
+                  data-src="./img/my-images/lightroom/Light Skin - PL07/IMG_001053_0.jpg"
+                  data-caption="Captured Moment · 01"
+                  tabindex="0"
+                >
+                  <img
+                    src="./img/my-images/lightroom/Light Skin - PL07/IMG_001053_0.jpg"
+                    alt="Hannah and Paul prenup photo 1"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+                </figure>
 
-          <!-- Bento Photo Grid -->
-          <div class="gallery-bento reveal" id="coupleGallery">
-            <figure
-              class="gallery-card gallery-card--landscape"
-              data-category="modern"
-              data-src="./img/my-images/web/modern/IMG_001053_0.jpg"
-              data-caption="Modern Series · 01"
-              tabindex="0"
-            >
-              <img
-                src="./img/my-images/web/modern/IMG_001053_0.jpg"
-                alt="Hannah and Paul modern shoot 1"
-                loading="lazy"
-                decoding="async"
-              />
-              <span class="gallery-tag">Modern</span>
-              <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
-            </figure>
+                <figure
+                  class="gallery-tile"
+                  data-src="./img/my-images/lightroom/Light Skin - PL07/Wedding portrait with natural balanced light.jpg"
+                  data-caption="Captured Moment · 02"
+                  tabindex="0"
+                >
+                  <img
+                    src="./img/my-images/lightroom/Light Skin - PL07/Wedding portrait with natural balanced light.jpg"
+                    alt="Hannah and Paul prenup photo 2"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+                </figure>
 
-            <figure
-              class="gallery-card gallery-card--portrait"
-              data-category="classic"
-              data-src="./img/my-images/web/classic/IMG_000720_0.jpg"
-              data-caption="Classic Series · 01"
-              tabindex="0"
-            >
-              <img
-                src="./img/my-images/web/classic/IMG_000720_0.jpg"
-                alt="Hannah and Paul classic shoot 1"
-                loading="lazy"
-                decoding="async"
-              />
-              <span class="gallery-tag">Classic</span>
-              <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
-            </figure>
+                <figure
+                  class="gallery-tile"
+                  data-src="./img/my-images/lightroom/Light Skin - PL07/IMG_005433_0.jpg"
+                  data-caption="Captured Moment · 03"
+                  tabindex="0"
+                >
+                  <img
+                    src="./img/my-images/lightroom/Light Skin - PL07/IMG_005433_0.jpg"
+                    alt="Hannah and Paul prenup photo 3"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+                </figure>
 
-            <figure
-              class="gallery-card gallery-card--portrait"
-              data-category="modern"
-              data-src="./img/my-images/web/modern/IMG_001339_0.jpg"
-              data-caption="Modern Series · 02"
-              tabindex="0"
-            >
-              <img
-                src="./img/my-images/web/modern/IMG_001339_0.jpg"
-                alt="Hannah and Paul modern shoot 2"
-                loading="lazy"
-                decoding="async"
-              />
-              <span class="gallery-tag">Modern</span>
-              <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
-            </figure>
+                <figure
+                  class="gallery-tile"
+                  data-src="./img/my-images/lightroom/Light Skin - PL07/IMG_002432_0.jpg"
+                  data-caption="Captured Moment · 04"
+                  tabindex="0"
+                >
+                  <img
+                    src="./img/my-images/lightroom/Light Skin - PL07/IMG_002432_0.jpg"
+                    alt="Hannah and Paul prenup photo 4"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+                </figure>
 
-            <figure
-              class="gallery-card gallery-card--landscape"
-              data-category="classic"
-              data-src="./img/my-images/web/classic/IMG_001545_0.jpg"
-              data-caption="Classic Series · 02"
-              tabindex="0"
-            >
-              <img
-                src="./img/my-images/web/classic/IMG_001545_0.jpg"
-                alt="Hannah and Paul classic shoot 2"
-                loading="lazy"
-                decoding="async"
-              />
-              <span class="gallery-tag">Classic</span>
-              <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
-            </figure>
+                <figure
+                  class="gallery-tile"
+                  data-src="./img/my-images/lightroom/Light Skin - PL07/IMG_004825_0.jpg"
+                  data-caption="Captured Moment · 05"
+                  tabindex="0"
+                >
+                  <img
+                    src="./img/my-images/lightroom/Light Skin - PL07/IMG_004825_0.jpg"
+                    alt="Hannah and Paul prenup photo 5"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+                </figure>
 
-            <figure
-              class="gallery-card gallery-card--portrait"
-              data-category="modern"
-              data-src="./img/my-images/web/modern/IMG_002852_0.jpg"
-              data-caption="Modern Series · 03"
-              tabindex="0"
-            >
-              <img
-                src="./img/my-images/web/modern/IMG_002852_0.jpg"
-                alt="Hannah and Paul modern shoot 3"
-                loading="lazy"
-                decoding="async"
-              />
-              <span class="gallery-tag">Modern</span>
-              <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
-            </figure>
+                <figure
+                  class="gallery-tile"
+                  data-src="./img/my-images/lightroom/Light Skin - PL07/IMG_005220_0.jpg"
+                  data-caption="Captured Moment · 06"
+                  tabindex="0"
+                >
+                  <img
+                    src="./img/my-images/lightroom/Light Skin - PL07/IMG_005220_0.jpg"
+                    alt="Hannah and Paul prenup photo 6"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+                </figure>
 
-            <figure
-              class="gallery-card gallery-card--landscape"
-              data-category="modern"
-              data-src="./img/my-images/web/modern/IMG_002432_0.jpg"
-              data-caption="Modern Series · 04"
-              tabindex="0"
-            >
-              <img
-                src="./img/my-images/web/modern/IMG_002432_0.jpg"
-                alt="Hannah and Paul modern shoot 4"
-                loading="lazy"
-                decoding="async"
-              />
-              <span class="gallery-tag">Modern</span>
-              <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
-            </figure>
+                <figure
+                  class="gallery-tile"
+                  data-src="./img/my-images/lightroom/Light Skin - PL07/IMG_002852_0.jpg"
+                  data-caption="Captured Moment · 07"
+                  tabindex="0"
+                >
+                  <img
+                    src="./img/my-images/lightroom/Light Skin - PL07/IMG_002852_0.jpg"
+                    alt="Hannah and Paul prenup photo 7"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+                </figure>
 
-            <figure
-              class="gallery-card gallery-card--portrait"
-              data-category="classic"
-              data-src="./img/my-images/web/classic/IMG_002059_0.jpg"
-              data-caption="Classic Series · 03"
-              tabindex="0"
-            >
-              <img
-                src="./img/my-images/web/classic/IMG_002059_0.jpg"
-                alt="Hannah and Paul classic shoot 3"
-                loading="lazy"
-                decoding="async"
-              />
-              <span class="gallery-tag">Classic</span>
-              <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
-            </figure>
+                <figure
+                  class="gallery-tile"
+                  data-src="./img/my-images/lightroom/Light Skin - PL07/IMG_005657_0.jpg"
+                  data-caption="Captured Moment · 08"
+                  tabindex="0"
+                >
+                  <img
+                    src="./img/my-images/lightroom/Light Skin - PL07/IMG_005657_0.jpg"
+                    alt="Hannah and Paul prenup photo 8"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+                </figure>
+              </div>
+              <button
+                type="button"
+                class="gallery-slider-btn gallery-slider-btn--next"
+                data-dir="next"
+                aria-label="Next photos"
+              >
+                <i class="bi bi-chevron-right"></i>
+              </button>
+              </div>
+              <div class="gallery-slider-thumbs" aria-label="Slider photo previews"></div>
+            </div>
+
+            <!-- Group 2 (Static Balanced Grid) -->
+            <div class="gallery-group" data-album="1">
+              <div class="gallery-grid-two">
+                <figure
+                  class="gallery-tile gallery-tile--landscape"
+                  data-src="./img/my-images/lightroom/Medium Skin - PM07/IMG_001545_0.jpg"
+                  data-caption="Captured Moment · 10"
+                  tabindex="0"
+                >
+                  <img
+                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_001545_0.jpg"
+                    alt="Hannah and Paul prenup photo 10"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+                </figure>
+
+                <figure
+                  class="gallery-tile gallery-tile--landscape"
+                  data-src="./img/my-images/lightroom/Medium Skin - PM07/IMG_085504_0.jpg"
+                  data-caption="Captured Moment · 13"
+                  tabindex="0"
+                >
+                  <img
+                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_085504_0.jpg"
+                    alt="Hannah and Paul prenup photo 13"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+                </figure>
+              </div>
+
+              <div class="gallery-grid-five">
+                <figure
+                  class="gallery-tile gallery-tile--portrait"
+                  data-src="./img/my-images/lightroom/Medium Skin - PM07/IMG_000720_0.jpg"
+                  data-caption="Captured Moment · 09"
+                  tabindex="0"
+                >
+                  <img
+                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_000720_0.jpg"
+                    alt="Hannah and Paul prenup photo 9"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+                </figure>
+
+                <figure
+                  class="gallery-tile gallery-tile--portrait"
+                  data-src="./img/my-images/lightroom/Medium Skin - PM07/IMG_002059_0.jpg"
+                  data-caption="Captured Moment · 11"
+                  tabindex="0"
+                >
+                  <img
+                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_002059_0.jpg"
+                    alt="Hannah and Paul prenup photo 11"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+                </figure>
+
+                <figure
+                  class="gallery-tile gallery-tile--portrait"
+                  data-src="./img/my-images/lightroom/Medium Skin - PM07/IMG_005917_0.jpg"
+                  data-caption="Captured Moment · 12"
+                  tabindex="0"
+                >
+                  <img
+                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_005917_0.jpg"
+                    alt="Hannah and Paul prenup photo 12"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+                </figure>
+
+                <figure
+                  class="gallery-tile gallery-tile--portrait"
+                  data-src="./img/my-images/lightroom/Medium Skin - PM07/IMG_085057_0.jpg"
+                  data-caption="Captured Moment · 14"
+                  tabindex="0"
+                >
+                  <img
+                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_085057_0.jpg"
+                    alt="Hannah and Paul prenup photo 14"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+                </figure>
+
+                <figure
+                  class="gallery-tile gallery-tile--portrait"
+                  data-src="./img/my-images/lightroom/Medium Skin - PM07/IMG_085721_0.jpg"
+                  data-caption="Captured Moment · 15"
+                  tabindex="0"
+                >
+                  <img
+                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_085721_0.jpg"
+                    alt="Hannah and Paul prenup photo 15"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+                </figure>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -394,7 +539,10 @@
               <div class="timeline-node" aria-hidden="true">
                 <i class="bi bi-geo-alt"></i>
               </div>
-              <div class="timeline-panel editorial-card">
+              <div
+                class="timeline-panel editorial-card"
+                style="--panel-bg: url('./img/venue/old-filipino-feels.jpg');"
+              >
                 <span class="timeline-pill">Venue</span>
                 <h3 class="h4 fw-semibold mb-1">Casa Salome</h3>
                 <p class="text-body-muted small mb-0">Ceremony &amp; Reception</p>
@@ -406,7 +554,10 @@
               <div class="timeline-node" aria-hidden="true">
                 <i class="bi bi-calendar-heart"></i>
               </div>
-              <div class="timeline-panel editorial-card">
+              <div
+                class="timeline-panel editorial-card"
+                style="--panel-bg: url('./img/venue/28f9e9d0f4fee056fe00a50ac21c21b8.jpg');"
+              >
                 <span class="timeline-pill">Wedding Date</span>
                 <h3 class="h4 fw-semibold mb-1">February 7, 2027</h3>
                 <p class="text-body-muted small mb-0">Sunday Afternoon</p>
@@ -418,7 +569,10 @@
               <div class="timeline-node" aria-hidden="true">
                 <i class="bi bi-clock-history"></i>
               </div>
-              <div class="timeline-panel editorial-card">
+              <div
+                class="timeline-panel editorial-card"
+                style="--panel-bg: url('./img/venue/guest-arrival.jpg');"
+              >
                 <span class="timeline-pill">3:00 PM</span>
                 <h3 class="h4 fw-semibold mb-1">Guest Arrival</h3>
                 <p class="text-body-muted small mb-0">Registration &amp; welcome drinks</p>
@@ -430,7 +584,10 @@
               <div class="timeline-node" aria-hidden="true">
                 <i class="bi bi-gem"></i>
               </div>
-              <div class="timeline-panel editorial-card">
+              <div
+                class="timeline-panel editorial-card"
+                style="--panel-bg: url('./img/venue/ceremony.jpg');"
+              >
                 <span class="timeline-pill">4:00 PM</span>
                 <h3 class="h4 fw-semibold mb-1">The Ceremony</h3>
                 <p class="text-body-muted small mb-0">Exchange of vows</p>
@@ -442,7 +599,10 @@
               <div class="timeline-node" aria-hidden="true">
                 <i class="bi bi-cup-straw"></i>
               </div>
-              <div class="timeline-panel editorial-card">
+              <div
+                class="timeline-panel editorial-card"
+                style="--panel-bg: url('./img/venue/reception.jpg');"
+              >
                 <span class="timeline-pill">6:30 PM</span>
                 <h3 class="h4 fw-semibold mb-1">Reception</h3>
                 <p class="text-body-muted small mb-0">Dinner, toasts &amp; celebration</p>
@@ -722,8 +882,30 @@
         </div>
       </section>
 
+      <!-- Gift Guide -->
+      <section id="gifts" class="section-space section-tint">
+        <div class="container">
+          <div class="row justify-content-center reveal">
+            <div class="col-lg-8">
+              <div class="editorial-card p-4 p-lg-5 text-center">
+                <div class="gift-icon mx-auto mb-3">
+                  <i class="bi bi-gift"></i>
+                </div>
+                <span class="section-kicker">A Note on Gifts</span>
+                <h2 class="section-title mb-3">Gift Guide</h2>
+                <p class="text-body-muted mx-auto mb-0" style="max-width: 600px;">
+                  Your presence and prayers on our wedding day are the greatest gifts we could ever ask for.
+                  Should you wish to bless us further as we begin our life together, a monetary gift towards
+                  our future home would be deeply appreciated.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- RSVP & Venue -->
-      <section id="rsvp" class="section-space section-tint">
+      <section id="rsvp" class="section-space">
         <div class="container">
           <div class="text-center mb-5 reveal">
             <span class="section-kicker">Kindly Reply</span>
@@ -888,7 +1070,7 @@
               <!-- Scan & Go -->
               <div class="editorial-card p-4">
                 <h3 class="h5 fw-semibold mb-3">Scan &amp; Go</h3>
-                <div class="row g-3">
+                <div class="row g-3 mb-3">
                   <div class="col-sm-6">
                     <div class="qr-card d-flex align-items-center p-3 h-100">
                       <img
@@ -918,6 +1100,24 @@
                     </div>
                   </div>
                 </div>
+                <div class="d-flex flex-wrap gap-2">
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=Casa+Salome"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-rose btn-pill flex-fill"
+                  >
+                    <i class="bi bi-geo-alt-fill me-1"></i> Open in Google Maps
+                  </a>
+                  <a
+                    href="https://waze.com/ul?q=Casa%20Salome&navigate=yes"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline-rose btn-pill flex-fill"
+                  >
+                    <i class="bi bi-compass me-1"></i> Open in Waze
+                  </a>
+                </div>
               </div>
             </div>
           </div>
@@ -925,7 +1125,7 @@
       </section>
 
       <!-- FAQs -->
-      <section id="faq" class="section-space">
+      <section id="faq" class="section-space section-tint">
         <div class="container">
           <div class="text-center mb-5 reveal">
             <span class="section-kicker">Good to Know</span>
