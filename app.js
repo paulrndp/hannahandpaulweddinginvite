@@ -60,9 +60,20 @@ const siteNav = document.getElementById("siteNav");
 const navMenu = document.getElementById("navMenu");
 
 const handleNavScroll = () => {
-  if (!siteNav) return;
-  siteNav.classList.toggle("scrolled", window.scrollY > 40);
+  if (siteNav) {
+    siteNav.classList.toggle("scrolled", window.scrollY > 40);
+  }
+  if (backToTopBtn) {
+    backToTopBtn.classList.toggle("is-visible", window.scrollY > 320);
+  }
 };
+
+// Floating Bottom-Right Dock (Back to Top)
+const backToTopBtn = document.getElementById("backToTopBtn");
+
+backToTopBtn?.addEventListener("click", () => {
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
 
 window.addEventListener("scroll", handleNavScroll, { passive: true });
 handleNavScroll();

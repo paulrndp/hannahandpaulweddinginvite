@@ -53,36 +53,6 @@
             <li class="nav-item"><a class="nav-link" href="#faq">FAQs</a></li>
           </ul>
           <div class="d-flex align-items-center gap-2 gap-lg-3 flex-wrap">
-            <div class="theme-switcher" role="group" aria-label="Theme Switcher">
-              <button
-                type="button"
-                class="theme-dot active"
-                data-theme-choice="champagne"
-                title="Champagne Rose Theme"
-                aria-label="Champagne Rose Theme"
-              ></button>
-              <button
-                type="button"
-                class="theme-dot"
-                data-theme-choice="slate"
-                title="Slate Blue Theme"
-                aria-label="Slate Blue Theme"
-              ></button>
-              <button
-                type="button"
-                class="theme-dot"
-                data-theme-choice="midnight"
-                title="Midnight Gold Theme"
-                aria-label="Midnight Gold Theme"
-              ></button>
-              <button
-                type="button"
-                class="theme-dot"
-                data-theme-choice="vintage"
-                title="Classic Vintage Theme"
-                aria-label="Classic Vintage Theme"
-              ></button>
-            </div>
             <a href="#rsvp" class="btn btn-rose btn-pill px-4">RSVP Now</a>
           </div>
         </div>
@@ -1036,34 +1006,17 @@
                     <p class="text-body-muted small mb-0">A glimpse of our celebration venue.</p>
                   </div>
                 </div>
-                <div class="row g-3">
-                  <div class="col-6">
-                    <div class="photo-card venue-thumb">
-                      <img
-                        src="./img/venue/old-filipino-feels.jpg"
-                        alt="Casa Salome heritage detail"
-                        loading="lazy"
-                      />
-                    </div>
-                  </div>
-                  <div class="col-6">
-                    <div class="photo-card venue-thumb">
-                      <img
-                        src="./img/venue/28f9e9d0f4fee056fe00a50ac21c21b8.jpg"
-                        alt="Casa Salome atmosphere"
-                        loading="lazy"
-                      />
-                    </div>
-                  </div>
-                  <div class="col-12">
-                    <div class="photo-card venue-wide">
-                      <img
-                        src="./img/venue/very-romantic-place.jpg"
-                        alt="Casa Salome romantic courtyard view"
-                        loading="lazy"
-                      />
-                    </div>
-                  </div>
+                <div class="venue-video-wrap">
+                  <video
+                    src="./img/Casa Salome Pampanga.mp4"
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    controls
+                    preload="metadata"
+                    aria-label="Casa Salome celebration venue video"
+                  ></video>
                 </div>
               </div>
 
@@ -1259,6 +1212,50 @@
         </a>
       </div>
     </footer>
+
+    <!-- Floating Bottom-Right Dock (Vertical Theme Switcher + Back to Top) -->
+    <div class="floating-dock" id="floatingDock" aria-label="Quick actions">
+      <div class="floating-theme-panel" role="group" aria-label="Theme Switcher">
+        <button
+          type="button"
+          class="theme-dot active"
+          data-theme-choice="champagne"
+          title="Champagne Rose Theme"
+          aria-label="Champagne Rose Theme"
+        ></button>
+        <button
+          type="button"
+          class="theme-dot"
+          data-theme-choice="slate"
+          title="Slate Blue Theme"
+          aria-label="Slate Blue Theme"
+        ></button>
+        <button
+          type="button"
+          class="theme-dot"
+          data-theme-choice="midnight"
+          title="Midnight Gold Theme"
+          aria-label="Midnight Gold Theme"
+        ></button>
+        <button
+          type="button"
+          class="theme-dot"
+          data-theme-choice="vintage"
+          title="Classic Vintage Theme"
+          aria-label="Classic Vintage Theme"
+        ></button>
+      </div>
+
+      <button
+        type="button"
+        class="floating-btn floating-top-btn"
+        id="backToTopBtn"
+        aria-label="Back to top"
+        title="Back to top"
+      >
+        <i class="bi bi-arrow-up"></i>
+      </button>
+    </div>
 
     <!-- Gallery Lightbox Modal -->
     <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Photo Preview">
