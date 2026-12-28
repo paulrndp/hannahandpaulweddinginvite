@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="midnight">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -31,6 +31,12 @@
       <div class="container">
         <a class="navbar-brand d-flex align-items-center" href="#top" aria-label="Hannah and Paul Home">
           <img src="./img/logo.png" alt="Hannah &amp; Paul Logo" class="brand-logo" />
+          <span
+            class="brand-mark ms-2 text-nowrap"
+            style="font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; letter-spacing: 0.04em;"
+          >
+            Hannah <span style="font-style: italic; font-weight: 400; color: var(--blush);">&amp;</span> Paul
+          </span>
         </a>
         <button
           class="navbar-toggler border-0 shadow-none"
@@ -166,14 +172,43 @@
                   </div>
                   <div class="milestone-item">
                     <div class="milestone-icon">
-                      <i class="bi bi-gem"></i>
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path d="M9 3h6l2 3-5 3-5-3 2-3z" />
+                        <circle cx="12" cy="14" r="6" />
+                      </svg>
                     </div>
                     <h6 class="milestone-date">May 24, 2025</h6>
                     <p class="milestone-label mb-0">The Proposal</p>
                   </div>
                   <div class="milestone-item">
                     <div class="milestone-icon">
-                      <i class="bi bi-calendar-heart"></i>
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="22"
+                        height="22"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <circle cx="9" cy="13" r="5" />
+                        <circle cx="15" cy="13" r="5" />
+                        <path d="M12 6l1.5-2h-3L12 6z" />
+                      </svg>
                     </div>
                     <h6 class="milestone-date">Feb 7, 2027</h6>
                     <p class="milestone-label mb-0">Our Wedding</p>
@@ -588,7 +623,14 @@
           <div class="text-center mb-5 reveal">
             <span class="section-kicker">Dress Code</span>
             <h2 class="section-title mb-2">Attire Guide</h2>
-            <p class="text-body-muted">We kindly request our guests to dress in our wedding palette.</p>
+            <p class="text-body-muted mb-3">We kindly request our guests to dress in our wedding palette.</p>
+            <div
+              class="d-inline-flex align-items-center gap-2 px-3 py-2 rounded-pill small fw-medium mx-auto"
+              style="background: rgba(220, 53, 69, 0.14); border: 1px solid rgba(220, 53, 69, 0.55); color: #f5c2c7;"
+            >
+              <i class="bi bi-exclamation-circle-fill" style="color: #ea868f;" aria-hidden="true"></i>
+              <span><strong>Please Note:</strong> Pure white is strictly reserved for the bride.</span>
+            </div>
           </div>
 
           <!-- 3 Columns: Clipart Attire Cards -->
@@ -651,6 +693,50 @@
             </div>
           </div>
 
+          <!-- 2 Columns: Girls & Boys Entourage -->
+          <div class="row g-4 justify-content-center align-items-stretch mb-4 reveal">
+            <!-- Girls Entourage -->
+            <div class="col-md-6 col-lg-5">
+              <div class="editorial-card p-4 text-center h-100 d-flex flex-column">
+                <h3 class="h4 fw-semibold mb-4">Girls Entourage</h3>
+                <div class="attire-image-wrapper mb-4 mx-auto" style="background: #EFECE7;">
+                  <img
+                    src="./img/my-images/abay/FlowerGirls.jpg"
+                    alt="Girls Entourage Attire Guide"
+                    class="img-fluid"
+                    style="object-fit: contain;"
+                    loading="lazy"
+                  />
+                </div>
+                <p class="text-body-muted small mb-0 mt-auto">
+                  Our girls entourage will wear soft, flowing dresses in <strong>Dusty Rose</strong> or
+                  <strong>Blush Pink</strong> (or <strong>Dusty Blue</strong>), paired with a matching hair bow and
+                  cream flats.
+                </p>
+              </div>
+            </div>
+
+            <!-- Boys Entourage -->
+            <div class="col-md-6 col-lg-5">
+              <div class="editorial-card p-4 text-center h-100 d-flex flex-column">
+                <h3 class="h4 fw-semibold mb-4">Boys Entourage</h3>
+                <div class="attire-image-wrapper mb-4 mx-auto" style="background: #EDEAE6;">
+                  <img
+                    src="./img/my-images/abay/Bearers.png"
+                    alt="Boys Entourage Attire Guide"
+                    class="img-fluid"
+                    style="object-fit: contain;"
+                    loading="lazy"
+                  />
+                </div>
+                <p class="text-body-muted small mb-0 mt-auto">
+                  Our boys entourage will wear a crisp white long-sleeve shirt with black trousers,
+                  black suspenders, brown shoes, and a <strong>Slate Blue</strong> or <strong>Dusty Blue</strong> bow tie.
+                </p>
+              </div>
+            </div>
+          </div>
+
           <!-- Solo Column: For Guests -->
           <div class="row justify-content-center reveal">
             <div class="col-12">
@@ -661,22 +747,36 @@
                   semi-formal outfits inspired by these soft, refined shades. Feel free to choose any style you like&mdash;these
                   colors will beautifully complement the celebration.
                 </p>
-                <div class="d-flex justify-content-center gap-4 flex-wrap">
-                  <div class="swatch-item">
-                    <div class="color-swatch" style="background-color: #63748E;" title="Slate Blue"></div>
-                    <span class="swatch-label">Slate Blue</span>
+                <div class="row g-4 justify-content-center mx-auto" style="max-width: 680px;">
+                  <div class="col-12 col-sm-6">
+                    <p class="small text-uppercase fw-semibold text-body-muted mb-3" style="letter-spacing: 0.08em;">
+                      For Gentlemen
+                    </p>
+                    <div class="d-flex justify-content-center gap-4 flex-wrap">
+                      <div class="swatch-item">
+                        <div class="color-swatch" style="background-color: #63748E;" title="Slate Blue"></div>
+                        <span class="swatch-label">Slate Blue</span>
+                      </div>
+                      <div class="swatch-item">
+                        <div class="color-swatch" style="background-color: #7D98B3;" title="Dusty Blue"></div>
+                        <span class="swatch-label">Dusty Blue</span>
+                      </div>
+                    </div>
                   </div>
-                  <div class="swatch-item">
-                    <div class="color-swatch" style="background-color: #7D98B3;" title="Dusty Blue"></div>
-                    <span class="swatch-label">Dusty Blue</span>
-                  </div>
-                  <div class="swatch-item">
-                    <div class="color-swatch" style="background-color: #C49E91;" title="Dusty Rose"></div>
-                    <span class="swatch-label">Dusty Rose</span>
-                  </div>
-                  <div class="swatch-item">
-                    <div class="color-swatch" style="background-color: #E2C6C2;" title="Blush Pink"></div>
-                    <span class="swatch-label">Blush Pink</span>
+                  <div class="col-12 col-sm-6">
+                    <p class="small text-uppercase fw-semibold text-body-muted mb-3" style="letter-spacing: 0.08em;">
+                      For Ladies
+                    </p>
+                    <div class="d-flex justify-content-center gap-4 flex-wrap">
+                      <div class="swatch-item">
+                        <div class="color-swatch" style="background-color: #C49E91;" title="Dusty Rose"></div>
+                        <span class="swatch-label">Dusty Rose</span>
+                      </div>
+                      <div class="swatch-item">
+                        <div class="color-swatch" style="background-color: #E2C6C2;" title="Blush Pink"></div>
+                        <span class="swatch-label">Blush Pink</span>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -697,7 +797,7 @@
           <!-- Officiating Minister -->
           <div class="entourage-block mb-5 reveal">
             <p class="entourage-role">Officiating Minister</p>
-            <p class="h5 fw-normal text-ink mb-0">Pastor Felix T. Bas Jr.</p>
+            <p class="h5 fw-normal text-ink mb-0">Pastor Jeshua Caleb Miole</p>
           </div>
 
           <!-- Parents -->
@@ -705,15 +805,15 @@
             <div class="col-md-5">
               <div class="editorial-card p-4 h-100">
                 <p class="entourage-role mb-2">Parents of the Bride</p>
-                <p class="text-body-muted mb-1">Mrs. Pilipina B. Montemayor</p>
-                <p class="text-body-muted mb-0">Mr. Rodel V. Montemayor</p>
+                <p class="text-body-muted mb-1">Mrs. Pilipina Montemayor</p>
+                <p class="text-body-muted mb-0">Mr. Rodel Montemayor</p>
               </div>
             </div>
             <div class="col-md-5">
               <div class="editorial-card p-4 h-100">
                 <p class="entourage-role mb-2">Parents of the Groom</p>
-                <p class="text-body-muted mb-1">Mrs. Rosario R. Jimenez</p>
-                <p class="text-body-muted mb-0">Mr. Ricardo D. Jimenez</p>
+                <p class="text-body-muted mb-1">Mrs. Rosario Jimenez</p>
+                <p class="text-body-muted mb-0">Mr. Ricardo Jimenez</p>
               </div>
             </div>
           </div>
@@ -723,26 +823,30 @@
             <p class="entourage-role mb-4">Principal Sponsors</p>
             <div class="row g-4 justify-content-center text-body-muted">
               <div class="col-md-6 text-md-end">
-                <p class="mb-1">Atty. Lady Anne B. Valencia-Sangalang</p>
-                <p class="mb-1">Engr. Mari Anne B. Valencia-Revilla</p>
-                <p class="mb-1">Mrs. Cherrylyn R. Magpantay</p>
-                <p class="mb-1">Mrs. Analyn Santos</p>
-                <p class="mb-1">Mrs. Margie L. Bayaborda</p>
-                <p class="mb-1">Mrs. Emilyn B. Garcia</p>
-                <p class="mb-1">Ms. Sheryl Jimenez</p>
-                <p class="mb-1">Mrs. Louella Salenga</p>
-                <p class="mb-0">Mrs. Ma. Theresa De Jesus</p>
-              </div>
-              <div class="col-md-6 text-md-start">
-                <p class="mb-1">Engr. Kherwin-J B. Sangalang</p>
-                <p class="mb-1">Engr. Einstein Pocholo B. Revilla</p>
-                <p class="mb-1">Mr. Noelito C. Magpantay</p>
+                <p class="mb-1">Engr. Kherwin-J Sangalang</p>
+                <p class="mb-1">Engr. Einstein Pocholo Revilla</p>
+                <p class="mb-1">Mr. Noelito Magpantay</p>
                 <p class="mb-1">Cpt. Rodney Asentista</p>
                 <p class="mb-1">Mr. Mario Limboc</p>
-                <p class="mb-1">Mr. Herbert T. Mercado</p>
+                <p class="mb-1">Mr. Herbert Mercado</p>
                 <p class="mb-1">Mr. Edison Jimenez</p>
                 <p class="mb-1">Mr. Arnel Garcia</p>
-                <p class="mb-0">Mr. Florante Salunga</p>
+                <p class="mb-1">Mr. Florante Salunga</p>
+                <p class="mb-1">Mr. Roderick Castro</p>
+                <p class="mb-0">Mr. Josh Asentista</p>
+              </div>
+              <div class="col-md-6 text-md-start">
+                <p class="mb-1">Atty. Lady Anne Valencia-Sangalang, CPA</p>
+                <p class="mb-1">Engr. Mari Anne Valencia-Revilla</p>
+                <p class="mb-1">Mrs. Cherrylyn Magpantay</p>
+                <p class="mb-1">Mrs. Mia Gonda</p>
+                <p class="mb-1">Mrs. Margie Bayaborda</p>
+                <p class="mb-1">Mrs. Analyn Santos</p>
+                <p class="mb-1">Ms. Sheryl Jimenez</p>
+                <p class="mb-1">Mrs. Rowena Del Rosario</p>
+                <p class="mb-1">Mrs. Louella Salenga</p>
+                <p class="mb-1">Mrs. Emilyn Garcia</p>
+                <p class="mb-0">Mrs. Ma. Theresa De Jesus</p>
               </div>
             </div>
           </div>
@@ -753,22 +857,28 @@
             <div class="row g-4 justify-content-center">
               <div class="col-md-4">
                 <div class="editorial-card p-4 h-100">
-                  <h4 class="h5 fw-semibold mb-2">Candle</h4>
-                  <p class="text-body-muted mb-1">Aubrey R. Jimenez</p>
-                  <p class="text-body-muted mb-0">Edward R. Abistado</p>
+                  <h4 class="h5 fw-semibold mb-2">
+                    <i class="bi bi-fire me-2" style="color: var(--rose);" aria-hidden="true"></i>Candle
+                  </h4>
+                  <p class="text-body-muted mb-1">Aubrey Jimenez</p>
+                  <p class="text-body-muted mb-0">Edward Abistado</p>
                 </div>
               </div>
               <div class="col-md-4">
                 <div class="editorial-card p-4 h-100">
-                  <h4 class="h5 fw-semibold mb-2">Cord</h4>
+                  <h4 class="h5 fw-semibold mb-2">
+                    <i class="bi bi-infinity me-2" style="color: var(--rose);" aria-hidden="true"></i>Cord
+                  </h4>
                   <p class="text-body-muted mb-1">Alyssa Eunice Castro</p>
-                  <p class="text-body-muted mb-0">Archt. Jon Bernard T. Bajet</p>
+                  <p class="text-body-muted mb-0">Archt. Jon Bernard Bajet</p>
                 </div>
               </div>
               <div class="col-md-4">
                 <div class="editorial-card p-4 h-100">
-                  <h4 class="h5 fw-semibold mb-2">Veil</h4>
-                  <p class="text-body-muted mb-1">Jamielyn Shann B. Garcia</p>
+                  <h4 class="h5 fw-semibold mb-2">
+                    <i class="bi bi-stars me-2" style="color: var(--rose);" aria-hidden="true"></i>Veil
+                  </h4>
+                  <p class="text-body-muted mb-1">Jamielyn Shann Garcia</p>
                   <p class="text-body-muted mb-0">John Exequiel Ara&ntilde;ez</p>
                 </div>
               </div>
@@ -781,12 +891,21 @@
               <div class="editorial-card p-4 h-100">
                 <p class="entourage-role mb-3">Bridesmaids</p>
                 <div class="text-body-muted">
-                  <p class="mb-1">Aubrey R. Jimenez</p>
-                  <p class="mb-1">Alyssa Eunice Castro</p>
-                  <p class="mb-1">Marianne B. Canlapan</p>
-                  <p class="mb-1">Jamielyn Shann B. Garcia</p>
-                  <p class="mb-1">Airagene C. Gomez</p>
-                  <p class="mb-0">Noreen Cate P. Tanglao</p>
+                  <p class="mb-1">
+                    Alyssa Eunice Castro
+                    <span class="small ms-1" style="color: var(--rose);"><i class="bi bi-infinity me-1" aria-hidden="true"></i>(Cord)</span>
+                  </p>
+                  <p class="mb-1">
+                    Jamielyn Shann Garcia
+                    <span class="small ms-1" style="color: var(--rose);"><i class="bi bi-stars me-1" aria-hidden="true"></i>(Veil)</span>
+                  </p>
+                  <p class="mb-1">
+                    Aubrey Jimenez
+                    <span class="small ms-1" style="color: var(--rose);"><i class="bi bi-fire me-1" aria-hidden="true"></i>(Candle)</span>
+                  </p>
+                  <p class="mb-1">Marianne Canlapan</p>
+                  <p class="mb-1">Airagene Gomez</p>
+                  <p class="mb-0">Princess Kyla Tanglao</p>
                 </div>
               </div>
             </div>
@@ -794,12 +913,21 @@
               <div class="editorial-card p-4 h-100">
                 <p class="entourage-role mb-3">Groomsmen</p>
                 <div class="text-body-muted">
+                  <p class="mb-1">
+                    Archt. Jon Bernard Bajet
+                    <span class="small ms-1" style="color: var(--rose);"><i class="bi bi-infinity me-1" aria-hidden="true"></i>(Cord)</span>
+                  </p>
+                  <p class="mb-1">
+                    John Exequiel Ara&ntilde;ez
+                    <span class="small ms-1" style="color: var(--rose);"><i class="bi bi-stars me-1" aria-hidden="true"></i>(Veil)</span>
+                  </p>
+                  <p class="mb-1">
+                    Edward Abistado
+                    <span class="small ms-1" style="color: var(--rose);"><i class="bi bi-fire me-1" aria-hidden="true"></i>(Candle)</span>
+                  </p>
+                  <p class="mb-1">Lance Anthony Jimenez</p>
                   <p class="mb-1">Reden Jimenez</p>
-                  <p class="mb-1">Archt. Jon Bernard T. Bajet</p>
-                  <p class="mb-1">Edward R. Abistado</p>
-                  <p class="mb-1">Jasper Ronulo</p>
-                  <p class="mb-1">John Exequiel Ara&ntilde;ez</p>
-                  <p class="mb-0">Lance Anthony Jimenez</p>
+                  <p class="mb-0">Jasper Ronulo</p>
                 </div>
               </div>
             </div>
@@ -809,20 +937,26 @@
           <div class="row g-4 mb-5 justify-content-center reveal">
             <div class="col-md-4">
               <div class="editorial-card p-4 h-100">
-                <p class="entourage-role mb-2">Ring Bearer</p>
-                <p class="text-body-muted mb-0">Seth Cayden B. Layug</p>
+                <p class="entourage-role mb-2">
+                  <i class="bi bi-gem me-2" aria-hidden="true"></i>Ring Bearer
+                </p>
+                <p class="text-body-muted mb-0">Seth Cayden Layug</p>
               </div>
             </div>
             <div class="col-md-4">
               <div class="editorial-card p-4 h-100">
-                <p class="entourage-role mb-2">Coin Bearer</p>
-                <p class="text-body-muted mb-0">Ellise Anne V. Revilla</p>
+                <p class="entourage-role mb-2">
+                  <i class="bi bi-coin me-2" aria-hidden="true"></i>Coin Bearer
+                </p>
+                <p class="text-body-muted mb-0">Ellise Anne Revilla</p>
               </div>
             </div>
             <div class="col-md-4">
               <div class="editorial-card p-4 h-100">
-                <p class="entourage-role mb-2">Bible Bearer</p>
-                <p class="text-body-muted mb-0">Renzo J. Padit</p>
+                <p class="entourage-role mb-2">
+                  <i class="bi bi-book me-2" aria-hidden="true"></i>Bible Bearer
+                </p>
+                <p class="text-body-muted mb-0">Renzo Padit</p>
               </div>
             </div>
           </div>
@@ -831,20 +965,27 @@
           <div class="row g-4 justify-content-center reveal">
             <div class="col-md-5">
               <div class="editorial-card p-4 h-100">
-                <p class="entourage-role mb-3">Flower Girls</p>
+                <p class="entourage-role mb-3">
+                  <i class="bi bi-flower1 me-2" aria-hidden="true"></i>Flower Girls
+                </p>
                 <div class="text-body-muted">
-                  <p class="mb-1">Ariana Katrine L. Ara&ntilde;ez</p>
-                  <p class="mb-1">Prielle Anne V. Revilla</p>
-                  <p class="mb-0">Miracle Anne V. Sangalang</p>
+                  <p class="mb-1">Ariana Katrine Ara&ntilde;ez</p>
+                  <p class="mb-1">Prielle Anne Revilla</p>
+                  <p class="mb-1">Miracle Anne Sangalang</p>
+                  <p class="mb-1">Breeana Nicole Sabat</p>
+                  <p class="mb-0">Kenna Aviana Tanglao</p>
                 </div>
               </div>
             </div>
             <div class="col-md-5">
               <div class="editorial-card p-4 h-100">
-                <p class="entourage-role mb-3">Ushers</p>
+                <p class="entourage-role mb-3">
+                  <i class="bi bi-people me-2" aria-hidden="true"></i>Ushers
+                </p>
                 <div class="text-body-muted">
-                  <p class="mb-1">Gideon V. Sangalang</p>
-                  <p class="mb-0">Shon Franzen S. Soliman</p>
+                  <p class="mb-1">Gideon Sangalang</p>
+                  <p class="mb-1">Shon Franzen Soliman</p>
+                  <p class="mb-0">Carlisle Justin Garcia</p>
                 </div>
               </div>
             </div>
@@ -1219,6 +1360,13 @@
         <button
           type="button"
           class="theme-dot active"
+          data-theme-choice="midnight"
+          title="Midnight Gold Theme"
+          aria-label="Midnight Gold Theme"
+        ></button>
+        <button
+          type="button"
+          class="theme-dot"
           data-theme-choice="champagne"
           title="Champagne Rose Theme"
           aria-label="Champagne Rose Theme"
@@ -1229,13 +1377,6 @@
           data-theme-choice="slate"
           title="Slate Blue Theme"
           aria-label="Slate Blue Theme"
-        ></button>
-        <button
-          type="button"
-          class="theme-dot"
-          data-theme-choice="midnight"
-          title="Midnight Gold Theme"
-          aria-label="Midnight Gold Theme"
         ></button>
         <button
           type="button"

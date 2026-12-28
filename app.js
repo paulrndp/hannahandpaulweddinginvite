@@ -40,11 +40,11 @@ const applyTheme = (themeName) => {
     document.documentElement.setAttribute("data-theme", themeName);
   }
   themeButtons.forEach((btn) => {
-    btn.classList.toggle("active", btn.dataset.themeChoice === (themeName || "champagne"));
+    btn.classList.toggle("active", btn.dataset.themeChoice === (themeName || "midnight"));
   });
 };
 
-const savedTheme = localStorage.getItem("wedding-theme") || "champagne";
+const savedTheme = localStorage.getItem("wedding-theme") || "midnight";
 applyTheme(savedTheme);
 
 themeButtons.forEach((btn) => {
