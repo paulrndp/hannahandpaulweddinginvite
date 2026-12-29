@@ -268,6 +268,32 @@
             </p>
           </div>
 
+          <!-- Featured Prenup Video -->
+          <div class="row justify-content-center mb-5 reveal">
+            <div class="col-lg-10">
+              <div class="editorial-card p-3 p-md-4">
+                <div class="d-flex justify-content-between align-items-baseline mb-3">
+                  <div>
+                    <span class="section-kicker mb-1">Prenup Film</span>
+                    <h3 class="h4 fw-semibold mb-0">Hannah &amp; Paul</h3>
+                  </div>
+                </div>
+                <div class="venue-video-wrap">
+                  <video
+                    src="./img/prenup-video.mp4"
+                    muted
+                    loop
+                    playsinline
+                    controls
+                    preload="metadata"
+                    style="filter: none;"
+                    aria-label="Hannah and Paul prenup video"
+                  ></video>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <!-- Grouped Editorial Gallery -->
           <div class="gallery-groups reveal" id="coupleGallery">
             <!-- Group 1 (Slider) -->
@@ -1150,7 +1176,6 @@
                 <div class="venue-video-wrap">
                   <video
                     src="./img/Casa Salome Pampanga.mp4"
-                    autoplay
                     muted
                     loop
                     playsinline
@@ -1164,52 +1189,29 @@
               <!-- Scan & Go -->
               <div class="editorial-card p-4">
                 <h3 class="h5 fw-semibold mb-3">Scan &amp; Go</h3>
-                <div class="row g-3 mb-3">
-                  <div class="col-sm-6">
-                    <div class="qr-card d-flex align-items-center p-3 h-100">
-                      <img
-                        src="./img/qrcodes/googlemap-qr.png"
-                        alt="Google Map QR Code"
-                        class="qr-img flex-shrink-0"
-                        loading="lazy"
-                      />
-                      <div class="ms-3">
-                        <h4 class="h6 fw-semibold mb-1">Google Map</h4>
-                        <p class="text-body-muted small mb-0">Navigate to Casa Salome</p>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="col-sm-6">
-                    <div class="qr-card d-flex align-items-center p-3 h-100">
-                      <img
-                        src="./img/qrcodes/googleforms-qr.png"
-                        alt="Google Form QR Code"
-                        class="qr-img flex-shrink-0"
-                        loading="lazy"
-                      />
-                      <div class="ms-3">
-                        <h4 class="h6 fw-semibold mb-1">Google Form</h4>
-                        <p class="text-body-muted small mb-0">RSVP via mobile</p>
-                      </div>
-                    </div>
+                <div class="qr-card d-flex align-items-center p-3 p-sm-4 mb-3">
+                  <img
+                    src="./img/qrcodes/googlemap-qr.png"
+                    alt="Google Maps QR Code"
+                    class="qr-img flex-shrink-0"
+                    style="width: 104px; height: 104px;"
+                    loading="lazy"
+                  />
+                  <div class="ms-3 ms-sm-4">
+                    <h4 class="h5 fw-semibold mb-1">Google Maps</h4>
+                    <p class="text-body-muted small mb-0">
+                      Scan to navigate to Casa Salome (route starts from Marquee Mall).
+                    </p>
                   </div>
                 </div>
-                <div class="d-flex flex-wrap gap-2">
+                <div class="d-flex">
                   <a
                     href="https://www.google.com/maps/search/?api=1&query=Casa+Salome"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="btn btn-rose btn-pill flex-fill"
+                    class="btn btn-rose btn-pill w-100"
                   >
                     <i class="bi bi-geo-alt-fill me-1"></i> Open in Google Maps
-                  </a>
-                  <a
-                    href="https://waze.com/ul?q=Casa%20Salome&navigate=yes"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="btn btn-outline-rose btn-pill flex-fill"
-                  >
-                    <i class="bi bi-compass me-1"></i> Open in Waze
                   </a>
                 </div>
               </div>

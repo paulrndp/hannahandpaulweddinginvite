@@ -108,6 +108,25 @@ if ("IntersectionObserver" in window) {
   revealEls.forEach((el) => el.classList.add("is-visible"));
 }
 
+// Auto-play videos when scrolled into focus, pause when out of view
+const focusVideos = document.querySelectorAll(".venue-video-wrap video");
+if (focusVideos.length && "IntersectionObserver" in window) {
+  const videoObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        const video = entry.target;
+        if (entry.isIntersecting) {
+          video.play().catch(() => {});
+        } else if (!video.paused) {
+          video.pause();
+        }
+      });
+    },
+    { threshold: 0.45 }
+  );
+  focusVideos.forEach((video) => videoObserver.observe(video));
+}
+
 // Couple Gallery Sliders & Lightbox Preview
 const galleryGroups = Array.from(document.querySelectorAll("#coupleGallery .gallery-group"));
 const galleryTiles = Array.from(document.querySelectorAll("#coupleGallery .gallery-tile"));
