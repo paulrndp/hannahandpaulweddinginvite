@@ -22,7 +22,15 @@
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      media="print"
+      onload="this.media='all'"
     />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      />
+    </noscript>
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
@@ -70,16 +78,20 @@
       <div class="hero-split" aria-hidden="true">
         <div class="hero-pane hero-pane--left">
           <img
-            src="./img/my-images/hero_1.jpg"
+            src="./img/my-images/hero_1.webp"
             alt="Hannah and Paul in modern Filipiniana attire"
             class="hero-photo"
+            fetchpriority="high"
+            decoding="async"
           />
         </div>
         <div class="hero-pane hero-pane--right">
           <img
-            src="./img/my-images/hero_2.jpg"
+            src="./img/my-images/hero_2.webp"
             alt="Hannah and Paul in classic vintage attire"
             class="hero-photo"
+            fetchpriority="high"
+            decoding="async"
           />
         </div>
       </div>
@@ -221,33 +233,37 @@
               <div class="story-collage">
                 <div class="collage-item collage-tall">
                   <img
-                    src="./img/my-images/lightroom/Light Skin - PL07/Wedding portrait with natural balanced light.jpg"
+                    src="./img/my-images/lightroom/Light Skin - PL07/Wedding portrait with natural balanced light.webp"
                     alt="Hannah and Paul modern portrait"
                     loading="lazy"
+                    decoding="async"
                     decoding="async"
                   />
                 </div>
                 <div class="collage-item collage-top">
                   <img
-                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_000720_0.jpg"
+                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_000720_0.webp"
                     alt="Hannah and Paul classic portrait"
                     loading="lazy"
                     decoding="async"
-                  />
-                </div>
-                <div class="collage-item">
-                  <img
-                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_002059_0.jpg"
-                    alt="Hannah and Paul classic close-up"
-                    loading="lazy"
                     decoding="async"
                   />
                 </div>
                 <div class="collage-item">
                   <img
-                    src="./img/my-images/lightroom/Light Skin - PL07/IMG_001053_0.jpg"
+                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_002059_0.webp"
+                    alt="Hannah and Paul classic close-up"
+                    loading="lazy"
+                    decoding="async"
+                    decoding="async"
+                  />
+                </div>
+                <div class="collage-item">
+                  <img
+                    src="./img/my-images/lightroom/Light Skin - PL07/IMG_001053_0.webp"
                     alt="Hannah and Paul together"
                     loading="lazy"
+                    decoding="async"
                     decoding="async"
                   />
                 </div>
@@ -281,11 +297,12 @@
                 <div class="venue-video-wrap">
                   <video
                     src="./img/prenup-video.mp4"
+                    poster="./img/prenup-poster.webp"
                     muted
                     loop
                     playsinline
                     controls
-                    preload="metadata"
+                    preload="none"
                     style="filter: none;"
                     aria-label="Hannah and Paul prenup video"
                   ></video>
@@ -310,14 +327,15 @@
                 <div class="gallery-slider-track" role="region" aria-label="Prenup photo slider">
                 <figure
                   class="gallery-tile"
-                  data-src="./img/my-images/lightroom/Light Skin - PL07/IMG_001053_0.jpg"
+                  data-src="./img/my-images/lightroom/Light Skin - PL07/IMG_001053_0.webp"
                   data-caption="Captured Moment · 01"
                   tabindex="0"
                 >
                   <img
-                    src="./img/my-images/lightroom/Light Skin - PL07/IMG_001053_0.jpg"
+                    src="./img/my-images/lightroom/Light Skin - PL07/IMG_001053_0.webp"
                     alt="Hannah and Paul prenup photo 1"
                     loading="lazy"
+                    decoding="async"
                     decoding="async"
                   />
                   <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
@@ -325,14 +343,15 @@
 
                 <figure
                   class="gallery-tile"
-                  data-src="./img/my-images/lightroom/Light Skin - PL07/Wedding portrait with natural balanced light.jpg"
+                  data-src="./img/my-images/lightroom/Light Skin - PL07/Wedding portrait with natural balanced light.webp"
                   data-caption="Captured Moment · 02"
                   tabindex="0"
                 >
                   <img
-                    src="./img/my-images/lightroom/Light Skin - PL07/Wedding portrait with natural balanced light.jpg"
+                    src="./img/my-images/lightroom/Light Skin - PL07/Wedding portrait with natural balanced light.webp"
                     alt="Hannah and Paul prenup photo 2"
                     loading="lazy"
+                    decoding="async"
                     decoding="async"
                   />
                   <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
@@ -340,14 +359,15 @@
 
                 <figure
                   class="gallery-tile"
-                  data-src="./img/my-images/lightroom/Light Skin - PL07/IMG_005433_0.jpg"
+                  data-src="./img/my-images/lightroom/Light Skin - PL07/IMG_005433_0.webp"
                   data-caption="Captured Moment · 03"
                   tabindex="0"
                 >
                   <img
-                    src="./img/my-images/lightroom/Light Skin - PL07/IMG_005433_0.jpg"
+                    src="./img/my-images/lightroom/Light Skin - PL07/IMG_005433_0.webp"
                     alt="Hannah and Paul prenup photo 3"
                     loading="lazy"
+                    decoding="async"
                     decoding="async"
                   />
                   <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
@@ -355,14 +375,15 @@
 
                 <figure
                   class="gallery-tile"
-                  data-src="./img/my-images/lightroom/Light Skin - PL07/IMG_002432_0.jpg"
+                  data-src="./img/my-images/lightroom/Light Skin - PL07/IMG_002432_0.webp"
                   data-caption="Captured Moment · 04"
                   tabindex="0"
                 >
                   <img
-                    src="./img/my-images/lightroom/Light Skin - PL07/IMG_002432_0.jpg"
+                    src="./img/my-images/lightroom/Light Skin - PL07/IMG_002432_0.webp"
                     alt="Hannah and Paul prenup photo 4"
                     loading="lazy"
+                    decoding="async"
                     decoding="async"
                   />
                   <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
@@ -370,14 +391,15 @@
 
                 <figure
                   class="gallery-tile"
-                  data-src="./img/my-images/lightroom/Light Skin - PL07/IMG_004825_0.jpg"
+                  data-src="./img/my-images/lightroom/Light Skin - PL07/IMG_004825_0.webp"
                   data-caption="Captured Moment · 05"
                   tabindex="0"
                 >
                   <img
-                    src="./img/my-images/lightroom/Light Skin - PL07/IMG_004825_0.jpg"
+                    src="./img/my-images/lightroom/Light Skin - PL07/IMG_004825_0.webp"
                     alt="Hannah and Paul prenup photo 5"
                     loading="lazy"
+                    decoding="async"
                     decoding="async"
                   />
                   <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
@@ -385,14 +407,15 @@
 
                 <figure
                   class="gallery-tile"
-                  data-src="./img/my-images/lightroom/Light Skin - PL07/IMG_005220_0.jpg"
+                  data-src="./img/my-images/lightroom/Light Skin - PL07/IMG_005220_0.webp"
                   data-caption="Captured Moment · 06"
                   tabindex="0"
                 >
                   <img
-                    src="./img/my-images/lightroom/Light Skin - PL07/IMG_005220_0.jpg"
+                    src="./img/my-images/lightroom/Light Skin - PL07/IMG_005220_0.webp"
                     alt="Hannah and Paul prenup photo 6"
                     loading="lazy"
+                    decoding="async"
                     decoding="async"
                   />
                   <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
@@ -400,14 +423,15 @@
 
                 <figure
                   class="gallery-tile"
-                  data-src="./img/my-images/lightroom/Light Skin - PL07/IMG_002852_0.jpg"
+                  data-src="./img/my-images/lightroom/Light Skin - PL07/IMG_002852_0.webp"
                   data-caption="Captured Moment · 07"
                   tabindex="0"
                 >
                   <img
-                    src="./img/my-images/lightroom/Light Skin - PL07/IMG_002852_0.jpg"
+                    src="./img/my-images/lightroom/Light Skin - PL07/IMG_002852_0.webp"
                     alt="Hannah and Paul prenup photo 7"
                     loading="lazy"
+                    decoding="async"
                     decoding="async"
                   />
                   <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
@@ -415,14 +439,15 @@
 
                 <figure
                   class="gallery-tile"
-                  data-src="./img/my-images/lightroom/Light Skin - PL07/IMG_005657_0.jpg"
+                  data-src="./img/my-images/lightroom/Light Skin - PL07/IMG_005657_0.webp"
                   data-caption="Captured Moment · 08"
                   tabindex="0"
                 >
                   <img
-                    src="./img/my-images/lightroom/Light Skin - PL07/IMG_005657_0.jpg"
+                    src="./img/my-images/lightroom/Light Skin - PL07/IMG_005657_0.webp"
                     alt="Hannah and Paul prenup photo 8"
                     loading="lazy"
+                    decoding="async"
                     decoding="async"
                   />
                   <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
@@ -445,14 +470,15 @@
               <div class="gallery-grid-two">
                 <figure
                   class="gallery-tile gallery-tile--landscape"
-                  data-src="./img/my-images/lightroom/Medium Skin - PM07/IMG_001545_0.jpg"
+                  data-src="./img/my-images/lightroom/Medium Skin - PM07/IMG_001545_0.webp"
                   data-caption="Captured Moment · 10"
                   tabindex="0"
                 >
                   <img
-                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_001545_0.jpg"
+                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_001545_0.webp"
                     alt="Hannah and Paul prenup photo 10"
                     loading="lazy"
+                    decoding="async"
                     decoding="async"
                   />
                   <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
@@ -460,14 +486,15 @@
 
                 <figure
                   class="gallery-tile gallery-tile--landscape"
-                  data-src="./img/my-images/lightroom/Medium Skin - PM07/IMG_085504_0.jpg"
+                  data-src="./img/my-images/lightroom/Medium Skin - PM07/IMG_085504_0.webp"
                   data-caption="Captured Moment · 13"
                   tabindex="0"
                 >
                   <img
-                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_085504_0.jpg"
+                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_085504_0.webp"
                     alt="Hannah and Paul prenup photo 13"
                     loading="lazy"
+                    decoding="async"
                     decoding="async"
                   />
                   <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
@@ -477,14 +504,15 @@
               <div class="gallery-grid-five">
                 <figure
                   class="gallery-tile gallery-tile--portrait"
-                  data-src="./img/my-images/lightroom/Medium Skin - PM07/IMG_000720_0.jpg"
+                  data-src="./img/my-images/lightroom/Medium Skin - PM07/IMG_000720_0.webp"
                   data-caption="Captured Moment · 09"
                   tabindex="0"
                 >
                   <img
-                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_000720_0.jpg"
+                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_000720_0.webp"
                     alt="Hannah and Paul prenup photo 9"
                     loading="lazy"
+                    decoding="async"
                     decoding="async"
                   />
                   <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
@@ -492,14 +520,15 @@
 
                 <figure
                   class="gallery-tile gallery-tile--portrait"
-                  data-src="./img/my-images/lightroom/Medium Skin - PM07/IMG_002059_0.jpg"
+                  data-src="./img/my-images/lightroom/Medium Skin - PM07/IMG_002059_0.webp"
                   data-caption="Captured Moment · 11"
                   tabindex="0"
                 >
                   <img
-                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_002059_0.jpg"
+                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_002059_0.webp"
                     alt="Hannah and Paul prenup photo 11"
                     loading="lazy"
+                    decoding="async"
                     decoding="async"
                   />
                   <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
@@ -507,14 +536,15 @@
 
                 <figure
                   class="gallery-tile gallery-tile--portrait"
-                  data-src="./img/my-images/lightroom/Medium Skin - PM07/IMG_005917_0.jpg"
+                  data-src="./img/my-images/lightroom/Medium Skin - PM07/IMG_005917_0.webp"
                   data-caption="Captured Moment · 12"
                   tabindex="0"
                 >
                   <img
-                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_005917_0.jpg"
+                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_005917_0.webp"
                     alt="Hannah and Paul prenup photo 12"
                     loading="lazy"
+                    decoding="async"
                     decoding="async"
                   />
                   <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
@@ -522,14 +552,15 @@
 
                 <figure
                   class="gallery-tile gallery-tile--portrait"
-                  data-src="./img/my-images/lightroom/Medium Skin - PM07/IMG_085057_0.jpg"
+                  data-src="./img/my-images/lightroom/Medium Skin - PM07/IMG_085057_0.webp"
                   data-caption="Captured Moment · 14"
                   tabindex="0"
                 >
                   <img
-                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_085057_0.jpg"
+                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_085057_0.webp"
                     alt="Hannah and Paul prenup photo 14"
                     loading="lazy"
+                    decoding="async"
                     decoding="async"
                   />
                   <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
@@ -537,14 +568,15 @@
 
                 <figure
                   class="gallery-tile gallery-tile--portrait"
-                  data-src="./img/my-images/lightroom/Medium Skin - PM07/IMG_085721_0.jpg"
+                  data-src="./img/my-images/lightroom/Medium Skin - PM07/IMG_085721_0.webp"
                   data-caption="Captured Moment · 15"
                   tabindex="0"
                 >
                   <img
-                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_085721_0.jpg"
+                    src="./img/my-images/lightroom/Medium Skin - PM07/IMG_085721_0.webp"
                     alt="Hannah and Paul prenup photo 15"
                     loading="lazy"
+                    decoding="async"
                     decoding="async"
                   />
                   <span class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
@@ -572,7 +604,7 @@
               </div>
               <div
                 class="timeline-panel editorial-card"
-                style="--panel-bg: url('./img/venue/old-filipino-feels.jpg');"
+                style="--panel-bg: url('./img/venue/old-filipino-feels.webp');"
               >
                 <span class="timeline-pill">Venue</span>
                 <h3 class="h4 fw-semibold mb-1">Casa Salome</h3>
@@ -587,7 +619,7 @@
               </div>
               <div
                 class="timeline-panel editorial-card"
-                style="--panel-bg: url('./img/venue/28f9e9d0f4fee056fe00a50ac21c21b8.jpg');"
+                style="--panel-bg: url('./img/venue/28f9e9d0f4fee056fe00a50ac21c21b8.webp');"
               >
                 <span class="timeline-pill">Wedding Date</span>
                 <h3 class="h4 fw-semibold mb-1">February 7, 2027</h3>
@@ -602,7 +634,7 @@
               </div>
               <div
                 class="timeline-panel editorial-card"
-                style="--panel-bg: url('./img/venue/guest-arrival.jpg');"
+                style="--panel-bg: url('./img/venue/guest-arrival.webp');"
               >
                 <span class="timeline-pill">3:00 PM</span>
                 <h3 class="h4 fw-semibold mb-1">Guest Arrival</h3>
@@ -617,7 +649,7 @@
               </div>
               <div
                 class="timeline-panel editorial-card"
-                style="--panel-bg: url('./img/venue/ceremony.jpg');"
+                style="--panel-bg: url('./img/venue/ceremony.webp');"
               >
                 <span class="timeline-pill">4:00 PM</span>
                 <h3 class="h4 fw-semibold mb-1">The Ceremony</h3>
@@ -632,7 +664,7 @@
               </div>
               <div
                 class="timeline-panel editorial-card"
-                style="--panel-bg: url('./img/venue/reception.jpg');"
+                style="--panel-bg: url('./img/venue/reception.webp');"
               >
                 <span class="timeline-pill">6:30 PM</span>
                 <h3 class="h4 fw-semibold mb-1">Reception</h3>
@@ -667,10 +699,11 @@
                 <h3 class="h4 fw-semibold mb-4">For Principal Sponsors</h3>
                 <div class="attire-image-wrapper mb-4 mx-auto">
                   <img
-                    src="./img/NinongNinang.png"
+                    src="./img/NinongNinang.webp"
                     alt="Ninong and Ninang Attire"
                     class="img-fluid"
                     loading="lazy"
+                    decoding="async"
                   />
                 </div>
                 <p class="text-body-muted small mb-0 mt-auto">
@@ -686,10 +719,11 @@
                 <h3 class="h4 fw-semibold mb-4">For Bridesmaids</h3>
                 <div class="attire-image-wrapper mb-4 mx-auto">
                   <img
-                    src="./img/my-images/abay/Bridesmaids.png"
+                    src="./img/my-images/abay/Bridesmaids.webp"
                     alt="Bridesmaids Attire Guide"
                     class="img-fluid"
                     loading="lazy"
+                    decoding="async"
                   />
                 </div>
                 <p class="text-body-muted small mb-0 mt-auto">
@@ -705,10 +739,11 @@
                 <h3 class="h4 fw-semibold mb-4">For Groomsmen</h3>
                 <div class="attire-image-wrapper mb-4 mx-auto">
                   <img
-                    src="./img/my-images/abay/Groomsmen.png"
+                    src="./img/my-images/abay/Groomsmen.webp"
                     alt="Groomsmen Attire Guide"
                     class="img-fluid"
                     loading="lazy"
+                    decoding="async"
                   />
                 </div>
                 <p class="text-body-muted small mb-0 mt-auto">
@@ -727,11 +762,12 @@
                 <h3 class="h4 fw-semibold mb-4">Girls Entourage</h3>
                 <div class="attire-image-wrapper mb-4 mx-auto" style="background: #EFECE7;">
                   <img
-                    src="./img/my-images/abay/FlowerGirls.jpg"
+                    src="./img/my-images/abay/FlowerGirls.webp"
                     alt="Girls Entourage Attire Guide"
                     class="img-fluid"
                     style="object-fit: contain;"
                     loading="lazy"
+                    decoding="async"
                   />
                 </div>
                 <p class="text-body-muted small mb-0 mt-auto">
@@ -748,11 +784,12 @@
                 <h3 class="h4 fw-semibold mb-4">Boys Entourage</h3>
                 <div class="attire-image-wrapper mb-4 mx-auto" style="background: #EDEAE6;">
                   <img
-                    src="./img/my-images/abay/Bearers.png"
+                    src="./img/my-images/abay/Bearers.webp"
                     alt="Boys Entourage Attire Guide"
                     class="img-fluid"
                     style="object-fit: contain;"
                     loading="lazy"
+                    decoding="async"
                   />
                 </div>
                 <p class="text-body-muted small mb-0 mt-auto">
@@ -1176,11 +1213,12 @@
                 <div class="venue-video-wrap">
                   <video
                     src="./img/Casa Salome Pampanga.mp4"
+                    poster="./img/casa-salome-poster.webp"
                     muted
                     loop
                     playsinline
                     controls
-                    preload="metadata"
+                    preload="none"
                     aria-label="Casa Salome celebration venue video"
                   ></video>
                 </div>
@@ -1189,19 +1227,32 @@
               <!-- Scan & Go -->
               <div class="editorial-card p-4">
                 <h3 class="h5 fw-semibold mb-3">Scan &amp; Go</h3>
-                <div class="qr-card d-flex align-items-center p-3 p-sm-4 mb-3">
-                  <img
-                    src="./img/qrcodes/googlemap-qr.png"
-                    alt="Google Maps QR Code"
-                    class="qr-img flex-shrink-0"
-                    style="width: 104px; height: 104px;"
-                    loading="lazy"
-                  />
-                  <div class="ms-3 ms-sm-4">
-                    <h4 class="h5 fw-semibold mb-1">Google Maps</h4>
-                    <p class="text-body-muted small mb-0">
-                      Scan to navigate to Casa Salome (route starts from Marquee Mall).
-                    </p>
+                <div class="qr-card p-3 p-sm-4 mb-3">
+                  <div class="d-flex flex-column flex-sm-row align-items-center text-center text-sm-start gap-3">
+                    <img
+                      src="./img/qrcodes/googlemap-qr.png"
+                      alt="Google Maps QR Code"
+                      class="qr-img flex-shrink-0"
+                      style="width: 100px; height: 100px;"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <div class="flex-grow-1 min-w-0">
+                      <h4 class="h5 fw-semibold mb-1">Google Maps</h4>
+                      <p class="text-body-muted small mb-2">
+                        Scan to navigate to Casa Salome.
+                      </p>
+                      <div class="qr-origin-row d-inline-flex align-items-center gap-2">
+                        <span class="qr-origin-label">Starting point</span>
+                        <img
+                          src="./img/marquee-mall-logo.webp"
+                          alt="Marquee Mall"
+                          class="marquee-mall-logo"
+                          loading="lazy"
+                          decoding="async"
+                        />
+                      </div>
+                    </div>
                   </div>
                 </div>
                 <div class="d-flex">
@@ -1356,37 +1407,57 @@
       </div>
     </footer>
 
-    <!-- Floating Bottom-Right Dock (Vertical Theme Switcher + Back to Top) -->
+    <!-- Floating Bottom-Right Dock (Collapsible Theme Switcher + Back to Top) -->
     <div class="floating-dock" id="floatingDock" aria-label="Quick actions">
-      <div class="floating-theme-panel" role="group" aria-label="Theme Switcher">
+      <div class="floating-theme-wrap" id="floatingThemeWrap">
+        <div
+          class="floating-theme-panel"
+          id="floatingThemePanel"
+          role="group"
+          aria-label="Theme Switcher"
+          aria-hidden="true"
+        >
+          <button
+            type="button"
+            class="theme-dot active"
+            data-theme-choice="midnight"
+            title="Midnight Gold Theme"
+            aria-label="Midnight Gold Theme"
+          ></button>
+          <button
+            type="button"
+            class="theme-dot"
+            data-theme-choice="champagne"
+            title="Champagne Rose Theme"
+            aria-label="Champagne Rose Theme"
+          ></button>
+          <button
+            type="button"
+            class="theme-dot"
+            data-theme-choice="slate"
+            title="Slate Blue Theme"
+            aria-label="Slate Blue Theme"
+          ></button>
+          <button
+            type="button"
+            class="theme-dot"
+            data-theme-choice="vintage"
+            title="Classic Vintage Theme"
+            aria-label="Classic Vintage Theme"
+          ></button>
+        </div>
+
         <button
           type="button"
-          class="theme-dot active"
-          data-theme-choice="midnight"
-          title="Midnight Gold Theme"
-          aria-label="Midnight Gold Theme"
-        ></button>
-        <button
-          type="button"
-          class="theme-dot"
-          data-theme-choice="champagne"
-          title="Champagne Rose Theme"
-          aria-label="Champagne Rose Theme"
-        ></button>
-        <button
-          type="button"
-          class="theme-dot"
-          data-theme-choice="slate"
-          title="Slate Blue Theme"
-          aria-label="Slate Blue Theme"
-        ></button>
-        <button
-          type="button"
-          class="theme-dot"
-          data-theme-choice="vintage"
-          title="Classic Vintage Theme"
-          aria-label="Classic Vintage Theme"
-        ></button>
+          class="floating-btn"
+          id="themeToggleBtn"
+          aria-expanded="false"
+          aria-controls="floatingThemePanel"
+          aria-label="Toggle theme switcher"
+          title="Change theme"
+        >
+          <i class="bi bi-palette"></i>
+        </button>
       </div>
 
       <button
@@ -1417,8 +1488,8 @@
       </button>
     </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
-    <script src="./app.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
+    <script defer src="./app.js"></script>
   </body>
 </html>

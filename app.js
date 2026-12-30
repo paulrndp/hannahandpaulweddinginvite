@@ -55,6 +55,39 @@ themeButtons.forEach((btn) => {
   });
 });
 
+// Collapsible Floating Theme Switcher
+const floatingThemeWrap = document.getElementById("floatingThemeWrap");
+const floatingThemePanel = document.getElementById("floatingThemePanel");
+const themeToggleBtn = document.getElementById("themeToggleBtn");
+
+const setThemePanelOpen = (isOpen) => {
+  if (!floatingThemePanel || !themeToggleBtn) return;
+  floatingThemePanel.classList.toggle("is-open", isOpen);
+  floatingThemePanel.setAttribute("aria-hidden", String(!isOpen));
+  themeToggleBtn.setAttribute("aria-expanded", String(isOpen));
+};
+
+themeToggleBtn?.addEventListener("click", () => {
+  const isOpen = floatingThemePanel?.classList.contains("is-open");
+  setThemePanelOpen(!isOpen);
+});
+
+document.addEventListener("click", (event) => {
+  if (
+    floatingThemePanel?.classList.contains("is-open") &&
+    floatingThemeWrap &&
+    !floatingThemeWrap.contains(event.target)
+  ) {
+    setThemePanelOpen(false);
+  }
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && floatingThemePanel?.classList.contains("is-open")) {
+    setThemePanelOpen(false);
+  }
+});
+
 // Floating Navbar Scroll State & Mobile Collapse
 const siteNav = document.getElementById("siteNav");
 const navMenu = document.getElementById("navMenu");
