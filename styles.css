@@ -179,6 +179,29 @@ h5,
   text-decoration: none;
 }
 
+.brand-text {
+  width: fit-content;
+}
+
+.brand-date {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  margin-top: 0.2rem;
+  color: rgba(255, 255, 255, 0.82);
+  transition: color 0.3s ease;
+}
+
+.site-nav.scrolled .brand-date {
+  color: var(--muted);
+}
+
 .brand-logo {
   height: 44px;
   width: auto;
