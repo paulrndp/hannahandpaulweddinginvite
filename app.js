@@ -341,17 +341,6 @@ const rsvpSuccessText = document.getElementById("rsvpSuccessText");
 const rsvpError = document.getElementById("rsvpError");
 const rsvpSubmitBtn = document.getElementById("rsvpSubmitBtn");
 const rsvpResetBtn = document.getElementById("rsvpResetBtn");
-const guestsCountWrap = document.getElementById("guestsCountWrap");
-const attendanceRadios = document.querySelectorAll('input[name="attendance"]');
-
-const syncGuestsVisibility = () => {
-  if (!guestsCountWrap) return;
-  const selected = document.querySelector('input[name="attendance"]:checked')?.value;
-  guestsCountWrap.classList.toggle("d-none", selected !== "Joyfully Accepts");
-};
-
-attendanceRadios.forEach((radio) => radio.addEventListener("change", syncGuestsVisibility));
-syncGuestsVisibility();
 
 if (rsvpForm) {
   rsvpForm.addEventListener("submit", async (e) => {
@@ -362,7 +351,7 @@ if (rsvpForm) {
     const fullName = String(formData.get("fullName") || "").trim();
     const contact = String(formData.get("contact") || "").trim();
     const attendance = String(formData.get("attendance") || "Joyfully Accepts").trim();
-    const guestsCount = attendance === "Joyfully Accepts" ? String(formData.get("guestsCount") || "1") : "0";
+    const guestsCount = attendance === "Joyfully Accepts" ? "1" : "0";
     const message = String(formData.get("message") || "").trim();
 
     if (!fullName || !contact) {
@@ -410,14 +399,13 @@ if (rsvpForm) {
       if (rsvpSuccessText) {
         rsvpSuccessText.textContent =
           attendance === "Joyfully Accepts"
-            ? `Thank you, ${fullName}! Your RSVP for ${guestsCount} guest(s) has been recorded. We can't wait to celebrate with you on February 7, 2027!`
+            ? `Thank you, ${fullName}! Your RSVP has been recorded. We can't wait to celebrate with you on February 7, 2027!`
             : `Thank you for letting us know, ${fullName}. We will miss you on our special day!`;
       }
 
       rsvpForm.classList.add("d-none");
       rsvpSuccess?.classList.remove("d-none");
       rsvpForm.reset();
-      syncGuestsVisibility();
     } catch (err) {
       if (rsvpError) {
         rsvpError.textContent = err.message || "Something went wrong. Please try again.";
