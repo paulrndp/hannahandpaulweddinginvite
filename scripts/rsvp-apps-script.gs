@@ -42,6 +42,17 @@ function jsonResponse_(payload) {
   );
 }
 
+function buildRowByHeaders_(sheet, valuesByHeader) {
+  const lastCol = Math.max(sheet.getLastColumn(), HEADERS.length);
+  const headerRow = sheet.getRange(1, 1, 1, lastCol).getValues()[0];
+  return headerRow.map(function (cell) {
+    const key = String(cell || "").trim().toLowerCase();
+    return Object.prototype.hasOwnProperty.call(valuesByHeader, key)
+      ? valuesByHeader[key]
+      : "";
+  });
+}
+
 function doPost(e) {
   try {
     const raw = e && e.postData && e.postData.contents ? e.postData.contents : "{}";
@@ -58,14 +69,16 @@ function doPost(e) {
     }
 
     const sheet = getOrCreateSheet_();
-    sheet.appendRow([
-      new Date(),
-      fullName,
-      contact,
-      attendance,
-      message,
-      ipAddress,
-    ]);
+    const row = buildRowByHeaders_(sheet, {
+      "timestamp": new Date(),
+      "full name": fullName,
+      "email / contact": contact,
+      "attendance": attendance,
+      "message": message,
+      "ip": ipAddress,
+      "ip address": ipAddress,
+    });
+    sheet.appendRow(row);
 
     return jsonResponse_({ ok: true });
   } catch (err) {
