@@ -1503,7 +1503,7 @@ h5,
   transform: translateY(-50%);
 }
 
-/* Floating Bottom-Right Dock (Theme + Back to Top) */
+/* Floating Bottom-Right Dock (Theme + Back to Top + RSVP CTA) */
 .floating-dock {
   position: fixed;
   right: max(1.15rem, env(safe-area-inset-right));
@@ -1511,7 +1511,7 @@ h5,
   z-index: 1030;
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: flex-end;
   gap: 0.65rem;
   pointer-events: none;
 }
@@ -1605,6 +1605,76 @@ h5,
   transform: translateY(-2px);
 }
 
+.floating-rsvp-btn,
+.nav-rsvp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: linear-gradient(135deg, var(--rose) 0%, var(--rose-hover) 100%);
+  color: #ffffff;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.28);
+  animation: rsvpFloatPulse 2.8s ease-in-out infinite;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, opacity 0.25s ease, visibility 0.25s ease, max-height 0.25s ease, padding 0.25s ease, margin-top 0.25s ease, border-width 0.25s ease;
+}
+
+.floating-rsvp-btn {
+  max-height: 54px;
+  padding: 0.78rem 1.35rem;
+  font-size: 0.94rem;
+}
+
+.nav-rsvp-btn {
+  padding: 0.62rem 1.2rem;
+  font-size: 0.9rem;
+}
+
+.floating-rsvp-btn:hover,
+.floating-rsvp-btn:focus-visible,
+.nav-rsvp-btn:hover,
+.nav-rsvp-btn:focus-visible {
+  color: #ffffff;
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.34);
+}
+
+.nav-rsvp-btn.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(-4px) scale(0.95);
+}
+
+.floating-rsvp-btn.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  max-height: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  border-width: 0;
+  margin-top: -0.65rem;
+  overflow: hidden;
+  transform: translateY(10px) scale(0.95);
+}
+
+@keyframes rsvpFloatPulse {
+  0%,
+  100% {
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.28), 0 0 0 0 rgba(255, 255, 255, 0.32);
+  }
+  50% {
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.32), 0 0 0 8px rgba(255, 255, 255, 0);
+  }
+}
+
 /* Scroll Reveal */
 .reveal {
   opacity: 0;
@@ -1631,7 +1701,9 @@ h5,
   .hero-pane--right,
   .hero-photo,
   .hero-logo,
-  .brand-logo {
+  .brand-logo,
+  .floating-rsvp-btn,
+  .nav-rsvp-btn {
     animation: none;
   }
 }
@@ -1733,6 +1805,15 @@ h5,
     width: 44px;
     height: 44px;
     font-size: 1.05rem;
+  }
+
+  .floating-rsvp-btn {
+    padding: 0.72rem 1.15rem;
+    font-size: 0.9rem;
+  }
+
+  .floating-rsvp-btn.is-hidden {
+    margin-top: -0.5rem;
   }
 
   .gallery-slider-track .gallery-tile {

@@ -101,12 +101,28 @@ const handleNavScroll = () => {
   }
 };
 
-// Floating Bottom-Right Dock (Back to Top)
+// Floating Bottom-Right Dock & Navbar RSVP CTA
 const backToTopBtn = document.getElementById("backToTopBtn");
+const floatingRsvpBtn = document.getElementById("floatingRsvpBtn");
+const navRsvpBtn = document.getElementById("navRsvpBtn");
+const rsvpSection = document.getElementById("rsvp");
 
 backToTopBtn?.addEventListener("click", () => {
   window.scrollTo({ top: 0, behavior: "smooth" });
 });
+
+if ((floatingRsvpBtn || navRsvpBtn) && rsvpSection && "IntersectionObserver" in window) {
+  const rsvpVisibilityObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        floatingRsvpBtn?.classList.toggle("is-hidden", entry.isIntersecting);
+        navRsvpBtn?.classList.toggle("is-hidden", entry.isIntersecting);
+      });
+    },
+    { threshold: 0.18 }
+  );
+  rsvpVisibilityObserver.observe(rsvpSection);
+}
 
 window.addEventListener("scroll", handleNavScroll, { passive: true });
 handleNavScroll();
@@ -346,7 +362,7 @@ const getVisitorIpAddress = async () => {
   const controller = new AbortController();
   const timeoutId = setTimeout(() => controller.abort(), 2500);
   try {
-    const res = await fetch("https://api64.ipify.org?format=json", {
+    const res = await fetch("https://api.ipify.org?format=json", {
       signal: controller.signal,
     });
     if (!res.ok) return "Unavailable";
