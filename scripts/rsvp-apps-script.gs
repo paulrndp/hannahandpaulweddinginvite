@@ -18,8 +18,8 @@ const HEADERS = [
   "Full Name",
   "Email / Contact",
   "Attendance",
-  "Number of Guests",
   "Message",
+  "IP Address",
 ];
 
 function getOrCreateSheet_() {
@@ -50,8 +50,8 @@ function doPost(e) {
     const fullName = String(data.fullName || "").trim();
     const contact = String(data.contact || "").trim();
     const attendance = String(data.attendance || "").trim();
-    const guestsCount = attendance === "Joyfully Accepts" ? Number(data.guestsCount || 1) : 0;
     const message = String(data.message || "").trim();
+    const ipAddress = String(data.ipAddress || "").trim() || "Unavailable";
 
     if (!fullName || !contact || !attendance) {
       return jsonResponse_({ ok: false, error: "Missing required RSVP fields." });
@@ -63,8 +63,8 @@ function doPost(e) {
       fullName,
       contact,
       attendance,
-      guestsCount,
       message,
+      ipAddress,
     ]);
 
     return jsonResponse_({ ok: true });

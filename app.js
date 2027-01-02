@@ -342,6 +342,23 @@ const rsvpError = document.getElementById("rsvpError");
 const rsvpSubmitBtn = document.getElementById("rsvpSubmitBtn");
 const rsvpResetBtn = document.getElementById("rsvpResetBtn");
 
+const getVisitorIpAddress = async () => {
+  const controller = new AbortController();
+  const timeoutId = setTimeout(() => controller.abort(), 2500);
+  try {
+    const res = await fetch("https://api64.ipify.org?format=json", {
+      signal: controller.signal,
+    });
+    if (!res.ok) return "Unavailable";
+    const data = await res.json();
+    return String(data?.ip || "").trim() || "Unavailable";
+  } catch {
+    return "Unavailable";
+  } finally {
+    clearTimeout(timeoutId);
+  }
+};
+
 if (rsvpForm) {
   rsvpForm.addEventListener("submit", async (e) => {
     e.preventDefault();
@@ -351,7 +368,6 @@ if (rsvpForm) {
     const fullName = String(formData.get("fullName") || "").trim();
     const contact = String(formData.get("contact") || "").trim();
     const attendance = String(formData.get("attendance") || "Joyfully Accepts").trim();
-    const guestsCount = attendance === "Joyfully Accepts" ? "1" : "0";
     const message = String(formData.get("message") || "").trim();
 
     if (!fullName || !contact) {
@@ -379,6 +395,7 @@ if (rsvpForm) {
     }
 
     try {
+      const ipAddress = await getVisitorIpAddress();
       const response = await fetch(RSVP_SCRIPT_URL, {
         method: "POST",
         headers: { "Content-Type": "text/plain;charset=utf-8" },
@@ -386,8 +403,8 @@ if (rsvpForm) {
           fullName,
           contact,
           attendance,
-          guestsCount,
           message,
+          ipAddress,
         }),
       });
 
